@@ -1,0 +1,14 @@
+{
+  "name": "lazymenu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LazyMenu 懒人食谱：每日自动排菜、周末出下周采购清单、记录实际吃了什么",
+  "type": "module",
+  "scripts": {
+    "import:recipes": "node scripts/import-howtocook.mjs",
+    "prototype": "node scripts/serve-prototype.mjs"
+  },
+  "dependencies": {
+    "lunar-javascript": "^1.7.3"
+  }
+}

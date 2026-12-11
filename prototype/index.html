@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LazyMenu 懒人食谱 · 原型</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header><h1 id="title">LazyMenu</h1><span class="tag">原型</span></header>
+  <main id="main"></main>
+  <nav id="tabs">
+    <button data-tab="today">今日</button>
+    <button data-tab="week">一周</button>
+    <button data-tab="list">采购</button>
+    <button data-tab="logs">记录</button>
+    <button data-tab="me">我的</button>
+  </nav>
+  <div id="sheet" class="overlay"></div>
+  <div id="picker" class="overlay"></div>
+  <div id="cook" class="overlay cook"></div>
+  <div id="toast"></div>
+</div>
+<script src="vendor/lunar.js"></script>
+<script src="data/recipes.js"></script>
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
