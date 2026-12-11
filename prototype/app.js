@@ -65,10 +65,11 @@
         // 旧数据：人数是一个数字，展开成早中晚各一个
         if (typeof s.settings.people !== 'object' || !s.settings.people) s.settings.people = { ...R.defaultSettings.people };
         if (!Array.isArray(s.settings.excludeGroups)) s.settings.excludeGroups = R.defaultSettings.excludeGroups.slice();
+        if (!Array.isArray(s.needs)) s.needs = [];
         return s;
       }
     } catch (e) { /* 重新初始化 */ }
-    return { version: 1, settings: JSON.parse(JSON.stringify(R.defaultSettings)), plans: {}, actuals: {}, purchased: {}, logs: [], dismissed: {}, createdAt: nowIso() };
+    return { version: 1, settings: JSON.parse(JSON.stringify(R.defaultSettings)), plans: {}, actuals: {}, purchased: {}, logs: [], dismissed: {}, needs: [], createdAt: nowIso() };
   }
   function save() { localStorage.setItem(KEY, JSON.stringify(S)); }
   function log(entry) { S.logs.unshift({ id: Math.random().toString(36).slice(2, 10), at: nowIso(), ...entry }); }
@@ -318,6 +319,71 @@
     toast(n ? `已记录。发现 ${n} 处接下来几天的菜和刚吃的重复，看首页提醒` : '已记录实际吃了什么（不影响采购清单）');
   }
 
+  // ---------- 缺货提醒 ----------
+  // 家里缺了/没了的东西：标记后一直提醒（首页横幅、采购页角标、网页标题、系统通知），点“已购买”才停。
+  const openNeeds = () => S.needs.filter((n) => !n.boughtAt);
+  const isOpenNeed = (name) => openNeeds().some((n) => n.name === name);
+  const needAge = (n) => { const d = daysBetween(n.addedAt.slice(0, 10), TODAY); return d <= 0 ? '今天标记' : `已提醒 ${d} 天`; };
+  function addNeed(raw) {
+    const name = normName(String(raw || '').trim());
+    if (!name) return;
+    if (isOpenNeed(name)) return toast(`「${name}」已经在必买清单里`);
+    S.needs.unshift({ id: Math.random().toString(36).slice(2, 10), name, addedAt: fmtLocal(), boughtAt: null });
+    log({ type: 'need', summary: `标记家里缺：${name}` });
+    save(); toast(`已加入必买：${name}。买到前会一直提醒`);
+  }
+  function setNeedBought(id, bought) {
+    const n = S.needs.find((x) => x.id === id); if (!n) return;
+    n.boughtAt = bought ? fmtLocal() : null;
+    if (!bought) n.addedAt = fmtLocal();
+    log({ type: 'need', summary: bought ? `已购买：${n.name}（停止提醒）` : `继续提醒：${n.name}` });
+    save(); toast(bought ? `「${n.name}」已购买，不再提醒。买错了可在采购页“最近买到的”里恢复` : `「${n.name}」会继续提醒`);
+  }
+  function removeNeed(id) {
+    const i = S.needs.findIndex((x) => x.id === id); if (i < 0) return;
+    const [n] = S.needs.splice(i, 1);
+    log({ type: 'need', summary: `删除必买（标错了）：${n.name}` });
+    save();
+  }
+  function fmtLocal() { const d = new Date(); return `${TODAY}T${pad(d.getHours())}:${pad(d.getMinutes())}`; }
+  // 系统通知：页面开着（包括在后台标签页）时，有未买的就每 needRemindHours 小时发一次。
+  // 原型是纯网页，关掉页面就收不到；正式版要用 App 推送或服务端 Web Push。
+  const canNotify = () => 'Notification' in window;
+  function checkNeedNotify(force) {
+    const list = openNeeds();
+    if (!list.length || !canNotify() || Notification.permission !== 'granted') return;
+    const last = S.lastNeedNotifyAt ? Date.parse(S.lastNeedNotifyAt) : 0;
+    if (!force && Date.now() - last < R.needRemindHours * 3600e3) return;
+    const wk = weekday(TODAY);
+    const body = `${list.map((n) => n.name).join('、')}${wk === 0 || wk === 6 ? '\n今天去采购别忘了买' : '\n这周采购时记得买'}`;
+    try {
+      const nt = new Notification(`家里缺 ${list.length} 样东西还没买`, { body, tag: 'lazymenu-needs', renotify: true, requireInteraction: true });
+      nt.onclick = () => { window.focus(); tab = 'list'; render(); nt.close(); };
+      S.lastNeedNotifyAt = new Date().toISOString(); save();
+    } catch (e) { /* 部分浏览器只允许在 Service Worker 里发通知 */ }
+  }
+  function needsBanner() {
+    const list = openNeeds();
+    if (!list.length) return '';
+    const wk = weekday(TODAY);
+    const head = wk === 0 || wk === 6 ? '今天去采购别忘了，家里缺这些：' : '家里缺这些，这周采购必须买：';
+    return `<div class="banner need"><b>${head}</b>
+      ${list.map((n) => `<div class="need-row"><span>${esc(n.name)} <small>${needAge(n)}</small></span><button class="btn sm" data-act="needBought" data-id="${n.id}">已购买</button></div>`).join('')}
+      <button class="link" data-act="goNeeds">去采购清单 ›</button></div>`;
+  }
+  function needsCard() {
+    const list = openNeeds();
+    const recent = S.needs.filter((n) => n.boughtAt && daysBetween(n.boughtAt.slice(0, 10), TODAY) <= 7);
+    const quick = R.needQuick.filter((x) => !isOpenNeed(normName(x)));
+    return `<section class="card need-card"><h3>必买：家里缺的 <small>买到前一直提醒</small></h3>
+      ${list.map((n) => `<div class="need-row"><span><b>${esc(n.name)}</b> <small>${needAge(n)}</small></span><span><button class="btn sm" data-act="needBought" data-id="${n.id}">已购买</button> <button class="link" data-act="needDel" data-id="${n.id}">删除</button></span></div>`).join('') || '<div class="empty">现在没有缺的东西</div>'}
+      <div class="custom"><input id="need-input" placeholder="家里缺什么？如：生抽、洗洁精"><button class="btn sm" data-act="needAddInput">标记缺了</button></div>
+      <div class="row wrap">${quick.map((x) => `<button class="mini" data-act="needAdd" data-name="${esc(x)}">+ ${esc(x)}</button>`).join('')}</div>
+      ${recent.length ? `<div class="grp">最近买到的</div>${recent.map((n) => `<div class="need-row done"><span>${esc(n.name)} <small>${short(n.boughtAt.slice(0, 10))}买到</small></span>${isOpenNeed(n.name) ? '' : `<button class="link" data-act="needAgain" data-id="${n.id}">没买到/还要提醒</button>`}</div>`).join('')}` : ''}
+    </section>`;
+  }
+  const needBtn = (name) => (isOpenNeed(name) ? '<span class="chip warn">已标缺</span>' : `<button class="mini" data-act="needAdd" data-name="${esc(name)}">缺了</button>`);
+
   // ---------- 重复提醒 ----------
   function repeatAlerts() {
     const out = [];
@@ -417,7 +483,7 @@
     const alerts = repeatAlerts();
     const nextMon = addDays(mondayOf(TODAY), 7);
     const wk = weekday(TODAY);
-    let h = '';
+    let h = needsBanner();
     if (wk === 6 || wk === 0) h += `<div class="banner info">周末啦，下周（${short(nextMon)} 起）的采购清单已经排好。<button class="link" data-act="goList">去看清单</button></div>`;
     for (const al of alerts) {
       const d = DISH.get(al.id);
@@ -445,8 +511,8 @@
     const fresh = items.filter((x) => x.cat !== '常备调料');
     const staples = items.filter((x) => x.cat === '常备调料');
     const done = fresh.filter((x) => bought[x.key]).length;
-    const row = (it) => `<div class="li ${bought[it.key] ? 'done' : ''}"><label><input type="checkbox" data-act="buy" data-key="${esc(it.key)}" ${bought[it.key] ? 'checked' : ''}>
-      <span class="li-name">${esc(it.name)}${it.optional ? '<small>（可选）</small>' : ''}</span><span class="li-q">${esc(showQty(it))}</span></label>
+    const row = (it, staple) => `<div class="li ${bought[it.key] ? 'done' : ''}"><label><input type="checkbox" data-act="buy" data-key="${esc(it.key)}" ${bought[it.key] ? 'checked' : ''}>
+      <span class="li-name">${esc(it.name)}${it.optional ? '<small>（可选）</small>' : ''}</span><span class="li-q">${esc(showQty(it))}</span>${staple === true ? needBtn(it.name) : ''}</label>
       <details><summary>${it.uses.length} 处用到</summary>${it.uses.map((u) => `<div>${short(u.date)}${MEAL_NAME[u.meal]}（${u.people} 人）· ${esc(u.dish)} <small>${esc(u.raw)}</small></div>`).join('')}</details></div>`;
     const group = (arr) => {
       const cats = [...new Set(arr.map((x) => x.cat))];
@@ -456,18 +522,19 @@
     const mid = fresh.filter((x) => x.batch === 'mid');
     return `<div class="seg"><button class="${listWeek === thisMon ? 'on' : ''}" data-act="lw" data-d="${thisMon}">本周剩余</button><button class="${listWeek === nextMon ? 'on' : ''}" data-act="lw" data-d="${nextMon}">下周</button></div>
       <p class="hint">${short(listWeek)} – ${short(addDays(listWeek, 6))} · 按每餐人数折算 · 已买 ${done}/${fresh.length}。数量按菜谱原文折算，向上取整，“约”表示估算。</p>
+      ${needsCard()}
       <section class="card"><h3>周末大采购</h3>${group(main) || '<div class="empty">无</div>'}</section>
       <section class="card"><h3>周三补鲜 <small>易坏的菜，周四以后才用，建议周三再买</small></h3>${group(mid) || '<div class="empty">无</div>'}</section>
-      <section class="card"><h3>常备调料 <small>检查家里够不够</small></h3>${staples.map(row).join('') || '<div class="empty">无</div>'}</section>`;
+      <section class="card"><h3>常备调料 <small>检查家里够不够</small></h3>${staples.map((it) => row(it, true)).join('') || '<div class="empty">无</div>'}</section>`;
   }
   function viewLogs() {
-    const types = { all: '全部', 'plan.change': '改计划', 'plan.revert': '撤回', people: '改人数', actual: '补录实际', settings: '设置' };
+    const types = { all: '全部', 'plan.change': '改计划', 'plan.revert': '撤回', people: '改人数', actual: '补录实际', need: '缺货提醒', settings: '设置' };
     const logs = S.logs.filter((l) => logFilter === 'all' || l.type === logFilter);
     const names = (arr) => (arr || []).map((it) => esc(itemName(it))).join('、') || '（空）';
     return `<div class="seg wrap">${Object.entries(types).map(([k, v]) => `<button class="${logFilter === k ? 'on' : ''}" data-act="lf" data-d="${k}">${v}</button>`).join('')}</div>
       ${logs.length ? logs.map((l) => `<section class="card log">
         <div class="day-h"><b>${esc(types[l.type] || l.type)}</b>${l.source === 'suggestion' ? chip('重复提醒触发', 'warn') : ''}${l.source === 'settings' ? chip('按设置自动换', 'warn') : ''}<span class="sp"></span><small>${new Date(l.at).toLocaleString('zh-CN')}</small></div>
-        ${l.type === 'settings' ? `<div>${esc(l.summary)}</div>` : l.type === 'people' ? `<div>${short(l.date)} ${WEEK[weekday(l.date)]} ${MEAL_NAME[l.meal]}</div><div class="diff"><span class="old">改前：${l.before} 人</span><span class="new">改后：${l.after} 人${l.toDefault ? '（恢复默认）' : ''}</span></div>` : `<div>${short(l.date)} ${WEEK[weekday(l.date)]} ${MEAL_NAME[l.meal] || ''}</div>
+        ${l.type === 'settings' || l.type === 'need' ? `<div>${esc(l.summary)}</div>` : l.type === 'people' ? `<div>${short(l.date)} ${WEEK[weekday(l.date)]} ${MEAL_NAME[l.meal]}</div><div class="diff"><span class="old">改前：${l.before} 人</span><span class="new">改后：${l.after} 人${l.toDefault ? '（恢复默认）' : ''}</span></div>` : `<div>${short(l.date)} ${WEEK[weekday(l.date)]} ${MEAL_NAME[l.meal] || ''}</div>
         <div class="diff"><span class="old">${l.type === 'actual' ? (l.beforeIsActual ? '原记录' : '原计划') : '改前'}：${names(l.before)}</span><span class="new">${l.type === 'actual' ? '实际' : '改后'}：${names(l.after)}</span></div>`}
         ${l.note ? `<div class="note">备注：${esc(l.note)}</div>` : ''}
         ${l.listDiff && l.listDiff.length ? `<details><summary>采购清单变化（${l.listDiff.length}）</summary><pre>${esc(l.listDiff.join('\n'))}</pre></details>` : ''}
@@ -490,6 +557,10 @@
         <div class="kv"><span>没按计划吃（补录）</span><b>${offPlan} 餐</b></div>
         <div class="grp">吃得最多</div>${top.map(([n, c]) => `<div class="kv"><span>${esc(n)}</span><b>${c} 次</b></div>`).join('') || '<div class="empty">暂无</div>'}
         <div class="grp">主要蛋白质来源</div><div class="bars">${Object.entries(prot).sort((a, b) => b[1] - a[1]).map(([n, c]) => `<div><span>${esc(n)}</span><i style="width:${Math.min(100, c * 8)}%"></i><b>${c}</b></div>`).join('')}</div>
+      </section>
+      <section class="card"><h3>缺货提醒通知</h3>
+        <p class="hint">在采购页标记“缺了”的东西，买到前：首页一直有提醒横幅、“采购”上有数字角标；开启通知后，页面开着时每 ${R.needRemindHours} 小时弹一次系统通知。<br>原型限制：关掉页面就收不到通知，正式版用 App 推送。</p>
+        <div class="row">${!canNotify() ? '<span class="chip">这个浏览器不支持通知</span>' : Notification.permission === 'granted' ? `<span class="chip ok">已开启</span><button class="btn sm ghost" data-act="needTestNotify">发一条试试</button>` : Notification.permission === 'denied' ? '<span class="chip warn">通知被浏览器拦截了：到地址栏左侧的网站设置里允许通知</span>' : '<button class="btn sm" data-act="needEnableNotify">开启系统通知</button>'}</div>
       </section>
       <section class="card"><h3>设置</h3>
         <div class="f">每餐默认人数 <small>（某一天某一餐人数不同时，点菜单上那一餐的“N 人”单独改）</small>
@@ -521,6 +592,10 @@
     $('#title').textContent = titles[tab];
     $('#main').innerHTML = views[tab]();
     document.querySelectorAll('#tabs button').forEach((b) => b.classList.toggle('on', b.dataset.tab === tab));
+    // 未买的缺货：采购标签角标 + 网页标题前缀（标签页在后台也看得到）
+    const n = openNeeds().length;
+    $('#tabs [data-tab="list"]').innerHTML = `采购${n ? `<i class="badge">${n}</i>` : ''}`;
+    document.title = `${n ? `(${n}) 缺货未买 · ` : ''}LazyMenu 懒人食谱 · 原型`;
   }
 
   // ---------- 详情 / 做菜模式 ----------
@@ -606,7 +681,7 @@
     const b = e.target.closest('[data-act], [data-tab]');
     if (!b) return;
     if (b.dataset.tab) { tab = b.dataset.tab; render(); window.scrollTo(0, 0); return; }
-    const { act, id, date, meal, key, d } = b.dataset;
+    const { act, id, date, meal, key, d, name } = b.dataset;
     switch (act) {
       case 'open': openDetail(id, date, meal); break;
       case 'close': $('#sheet').classList.remove('open'); break;
@@ -653,6 +728,14 @@
         render(); break;
       }
       case 'revert': setManual(date, meal, planOf(date, meal).auto.slice(), '恢复自动安排', 'manual'); render(); break;
+      case 'needAdd': addNeed(name); render(); break;
+      case 'needAddInput': { const inp = $('#need-input'); const v = inp.value.trim(); if (v) { v.split(/[,，、\s]+/).filter(Boolean).forEach(addNeed); render(); } break; }
+      case 'needBought': setNeedBought(id, true); render(); break;
+      case 'needAgain': setNeedBought(id, false); render(); break;
+      case 'needDel': if (confirm('删除这条？（标错了才删；买到了请点“已购买”）')) { removeNeed(id); render(); } break;
+      case 'goNeeds': tab = 'list'; render(); window.scrollTo(0, 0); break;
+      case 'needEnableNotify': Notification.requestPermission().then((p) => { if (p === 'granted') checkNeedNotify(true); render(); }); break;
+      case 'needTestNotify': if (openNeeds().length) checkNeedNotify(true); else new Notification('LazyMenu 通知测试', { body: '通知已开启，有缺货没买时会这样提醒' }); break;
       case 'pkClose': $('#picker').classList.remove('open'); break;
       case 'pkCat': picker.cat = d; renderPicker(); break;
       case 'pkSel': { const i = picker.sel.indexOf(id); if (i >= 0) picker.sel.splice(i, 1); else picker.sel.push(id); renderPicker(); break; }
@@ -700,6 +783,11 @@
     }
   });
 
+  document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.id === 'need-input') $('[data-act="needAddInput"]').click(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { render(); checkNeedNotify(); } });
+  setInterval(() => checkNeedNotify(), 10 * 60e3);
+
   ensurePlans();
   render();
+  checkNeedNotify();
 })();
