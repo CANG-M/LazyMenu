@@ -3,7 +3,7 @@
   "source": "https://github.com/Anduin2017/HowToCook",
   "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
   "license": "Unlicense",
-  "importedAt": "2026-12-11T07:32:46.263Z",
+  "importedAt": "2026-12-12T02:32:34.868Z",
   "count": 374,
   "failed": []
  },
@@ -1080,7 +1080,7 @@
     },
     {
      "raw": "蔬菜（比如土豆片/豆芽/花菜/生菜/……） 可有不同搭配，推荐合计重量 300g 至 500g",
-     "name": "蔬菜 可有不同搭配",
+     "name": "蔬菜可有不同搭配",
      "qty": 300,
      "qtyMax": 300,
      "unit": "g",
@@ -1456,10 +1456,10 @@
    "amounts": [
     {
      "raw": "草鱼 大约三斤",
-     "name": "草鱼 大约三斤",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "草鱼",
+     "qty": 3,
+     "qtyMax": 3,
+     "unit": "斤",
      "perServing": false,
      "optional": false
     },
@@ -1510,10 +1510,10 @@
     },
     {
      "raw": "桂皮 一小片",
-     "name": "桂皮 一小片",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "桂皮",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "片",
      "perServing": false,
      "optional": false
     },
@@ -1546,10 +1546,10 @@
     },
     {
      "raw": "青花椒 一小把",
-     "name": "青花椒 一小把",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "青花椒",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "把",
      "perServing": false,
      "optional": false
     },
@@ -1772,13 +1772,13 @@
      "name": "姜",
      "qty": 1,
      "qtyMax": 1,
-     "unit": null,
+     "unit": "块",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "酱油 每个生蚝 1 ml",
-     "name": "酱油 每个生蚝",
+     "name": "酱油每个生蚝",
      "qty": 1,
      "qtyMax": 1,
      "unit": "ml",
@@ -2067,10 +2067,10 @@
     },
     {
      "raw": "洋葱 一头",
-     "name": "洋葱 一头",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "洋葱",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "头",
      "perServing": false,
      "optional": false
     },
@@ -2471,10 +2471,10 @@
    "amounts": [
     {
      "raw": "鱼 建议新手以一条中等大小的鲫鱼上手，提前划好花刀，方便成熟（不然鱼背上容易夹生）",
-     "name": "鱼 建议新手以一条中等大小的鲫鱼上手",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "鱼",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "条",
      "perServing": false,
      "optional": false
     },
@@ -2507,7 +2507,7 @@
     },
     {
      "raw": "香菜按照个人口味",
-     "name": "香菜按照个人口味",
+     "name": "香菜",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -2692,10 +2692,10 @@
    "amounts": [
     {
      "raw": "鱼头一个",
-     "name": "鱼头一个",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "鱼头",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -2729,9 +2729,9 @@
     {
      "raw": "美人椒 1/4 个",
      "name": "美人椒",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.25,
+     "qtyMax": 0.25,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -2746,10 +2746,10 @@
     },
     {
      "raw": "八角两个，干辣椒五个",
-     "name": "八角两个",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "八角",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "个",
      "perServing": false,
      "optional": false
     }
@@ -2939,7 +2939,7 @@
    "amounts": [
     {
      "raw": "鲤鱼 （大约 2 斤）",
-     "name": "鲤鱼 （大约",
+     "name": "鲤鱼",
      "qty": 2,
      "qtyMax": 2,
      "unit": "斤",
@@ -2984,10 +2984,10 @@
     },
     {
      "raw": "干辣椒两个",
-     "name": "干辣椒两个",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "干辣椒",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -3289,27 +3289,27 @@
     },
     {
      "raw": "海鲜酱 15 g（替代：蚝油 12 g + 白砂糖 3 g）",
-     "name": "海鲜酱 15 g（替代",
-     "qty": 12,
-     "qtyMax": 12,
+     "name": "海鲜酱",
+     "qty": 15,
+     "qtyMax": 15,
      "unit": "g",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "黄豆酱 15 g（替代：生抽 12 ml + 老抽 2 ml + 白糖 1 g）",
-     "name": "黄豆酱 15 g（替代",
-     "qty": 12,
-     "qtyMax": 12,
-     "unit": "ml",
+     "name": "黄豆酱",
+     "qty": 15,
+     "qtyMax": 15,
+     "unit": "g",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "甜面酱 10 g（替代：白糖 5.5 g + 生抽 4 ml + 老抽 0.5 ml）",
-     "name": "甜面酱 10 g（替代",
-     "qty": 5.5,
-     "qtyMax": 5.5,
+     "name": "甜面酱",
+     "qty": 10,
+     "qtyMax": 10,
      "unit": "g",
      "perServing": false,
      "optional": false
@@ -3491,7 +3491,7 @@
     },
     {
      "raw": "黄油 约 20g",
-     "name": "黄油 约",
+     "name": "黄油",
      "qty": 20,
      "qtyMax": 20,
      "unit": "g",
@@ -3545,7 +3545,7 @@
     },
     {
      "raw": "料酒、朗姆酒或啤酒 15g 到 30g",
-     "name": "料酒、朗姆酒或啤酒",
+     "name": "料酒、朗姆酒",
      "qty": 15,
      "qtyMax": 15,
      "unit": "g",
@@ -3889,7 +3889,7 @@
    "amounts": [
     {
      "raw": "泡发好的海参（北极参） 4 个",
-     "name": "泡发好的海参",
+     "name": "海参",
      "qty": 4,
      "qtyMax": 4,
      "unit": "个",
@@ -4196,9 +4196,9 @@
     {
      "raw": "柠檬 1/4 个",
      "name": "柠檬",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.25,
+     "qtyMax": 0.25,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -4652,7 +4652,7 @@
    "amounts": [
     {
      "raw": "剑骨鱼或鲤鱼 1 条（约 750g，不去鳞）",
-     "name": "剑骨鱼或鲤鱼",
+     "name": "剑骨鱼",
      "qty": 1,
      "qtyMax": 1,
      "unit": "条",
@@ -5551,7 +5551,7 @@
     },
     {
      "raw": "黑胡椒粒 大概 15ml",
-     "name": "黑胡椒粒 大概",
+     "name": "黑胡椒粒",
      "qty": 15,
      "qtyMax": 15,
      "unit": "ml",
@@ -5670,16 +5670,16 @@
    "amounts": [
     {
      "raw": "吐司两片",
-     "name": "吐司两片",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "吐司",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "片",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "果酱足够涂满一面吐司的量",
-     "name": "果酱足够涂满一面吐司的量",
+     "name": "果酱足够涂满一面吐司",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -5754,7 +5754,7 @@
    "amounts": [
     {
      "raw": "鸡蛋的用量为 1 个。",
-     "name": "鸡蛋的用量为",
+     "name": "鸡蛋",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
@@ -5763,7 +5763,7 @@
     },
     {
      "raw": "盐的用量为 1 g 每个鸡蛋。",
-     "name": "盐的用量为",
+     "name": "盐",
      "qty": 1,
      "qtyMax": 1,
      "unit": "g",
@@ -5772,7 +5772,7 @@
     },
     {
      "raw": "油的用量为 5 mL 每个鸡蛋。",
-     "name": "油的用量为",
+     "name": "油",
      "qty": 5,
      "qtyMax": 5,
      "unit": "mL",
@@ -5876,19 +5876,19 @@
     },
     {
      "raw": "100°C 沸水 1500ml",
-     "name": "100°C 沸水 1500ml",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "沸水",
+     "qty": 1500,
+     "qtyMax": 1500,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "30°C 温水 1500ml",
-     "name": "30°C 温水 1500ml",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "温水",
+     "qty": 1500,
+     "qtyMax": 1500,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     }
@@ -6085,7 +6085,7 @@
     },
     {
      "raw": "温水或高汤 100-120ml（蛋液体积的 1.0-1.2 倍）",
-     "name": "温水或高汤",
+     "name": "温水",
      "qty": 100,
      "qtyMax": 120,
      "unit": "ml",
@@ -6112,7 +6112,7 @@
     },
     {
      "raw": "香油 几滴（出锅用）",
-     "name": "香油 几滴",
+     "name": "香油",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6198,7 +6198,7 @@
    "amounts": [
     {
      "raw": "鸡蛋🥚 1 个",
-     "name": "鸡蛋🥚",
+     "name": "鸡蛋",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
@@ -6207,7 +6207,7 @@
     },
     {
      "raw": "面粉🍚 15g",
-     "name": "面粉🍚",
+     "name": "面粉",
      "qty": 15,
      "qtyMax": 15,
      "unit": "g",
@@ -6216,7 +6216,7 @@
     },
     {
      "raw": "泡打粉🍚 2.5g",
-     "name": "泡打粉🍚",
+     "name": "泡打粉",
      "qty": 2.5,
      "qtyMax": 2.5,
      "unit": "g",
@@ -6225,7 +6225,7 @@
     },
     {
      "raw": "白（红）糖🍬 10g",
-     "name": "白糖🍬",
+     "name": "白糖",
      "qty": 10,
      "qtyMax": 10,
      "unit": "g",
@@ -6234,7 +6234,7 @@
     },
     {
      "raw": "盐🧂 1g",
-     "name": "盐🧂",
+     "name": "盐",
      "qty": 1,
      "qtyMax": 1,
      "unit": "g",
@@ -6243,7 +6243,7 @@
     },
     {
      "raw": "咖啡粉☕",
-     "name": "咖啡粉☕",
+     "name": "咖啡粉",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6252,7 +6252,7 @@
     },
     {
      "raw": "巧克力🍫",
-     "name": "巧克力🍫",
+     "name": "巧克力",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6261,7 +6261,7 @@
     },
     {
      "raw": "麦片🍿",
-     "name": "麦片🍿",
+     "name": "麦片",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6270,7 +6270,7 @@
     },
     {
      "raw": "牛奶🥛",
-     "name": "牛奶🥛",
+     "name": "牛奶",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6279,7 +6279,7 @@
     },
     {
      "raw": "坚果🥜",
-     "name": "坚果🥜",
+     "name": "坚果",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6288,7 +6288,7 @@
     },
     {
      "raw": "饼干屑🍪",
-     "name": "饼干屑🍪",
+     "name": "饼干屑",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6297,7 +6297,7 @@
     },
     {
      "raw": "香蕉🍌",
-     "name": "香蕉🍌",
+     "name": "香蕉",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6306,7 +6306,8 @@
     },
     {
      "raw": "非黑暗料理🍆",
-     "name": "非黑暗料理🍆",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6793,16 +6794,17 @@
    "amounts": [
     {
      "raw": "一个带皮玉米",
-     "name": "一个带皮玉米",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "带皮玉米",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "淹过玉米约半节指头的水",
-     "name": "淹过玉米约半节指头的水",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6811,16 +6813,18 @@
     },
     {
      "raw": "煮玉米的时候，开始和淡盐水，差不多 2 克盐加 50ml 的水",
-     "name": "煮玉米的时候",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": "克",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "根据口味选择加或者不加糖（可选）",
-     "name": "根据口味选择加或者不加糖",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -6888,7 +6892,7 @@
    "amounts": [
     {
      "raw": "鸡蛋的用量为 1 个，按照您的食量和锅的大小计算。",
-     "name": "鸡蛋的用量为",
+     "name": "鸡蛋",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
@@ -6978,9 +6982,10 @@
     },
     {
      "raw": "淹过鸡蛋约 2 公分的冷水",
-     "name": "淹过鸡蛋约",
-     "qty": 2,
-     "qtyMax": 2,
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
      "unit": null,
      "perServing": false,
      "optional": false
@@ -7048,10 +7053,10 @@
    "amounts": [
     {
      "raw": "饺子一包 （根据个人食量选择， 约 10 - 15 个）",
-     "name": "饺子一包 （根据个人食量选择",
-     "qty": 10,
-     "qtyMax": 15,
-     "unit": "个",
+     "name": "饺子",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "包",
      "perServing": false,
      "optional": false
     }
@@ -7144,9 +7149,9 @@
    "amounts": [
     {
      "raw": "鸡蛋两个，亦可选择两个蛋清，一个蛋黄。",
-     "name": "鸡蛋两个",
-     "qty": 1,
-     "qtyMax": 1,
+     "name": "鸡蛋",
+     "qty": 2,
+     "qtyMax": 2,
      "unit": "个",
      "perServing": false,
      "optional": true
@@ -7162,19 +7167,19 @@
     },
     {
      "raw": "牛奶一盒 约 250ml",
-     "name": "牛奶一盒 约",
-     "qty": 250,
-     "qtyMax": 250,
-     "unit": "ml",
+     "name": "牛奶",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "盒",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "蔬菜碎叶一把",
-     "name": "蔬菜碎叶一把",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "蔬菜碎叶",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "把",
      "perServing": false,
      "optional": false
     }
@@ -7255,29 +7260,29 @@
    "amounts": [
     {
      "raw": "🥛 牛奶 280ml/per",
-     "name": "🥛 牛奶",
+     "name": "牛奶",
      "qty": 280,
      "qtyMax": 280,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "🍳 鸡蛋 1 个/per",
-     "name": "🍳 鸡蛋",
+     "name": "鸡蛋",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "🍚 燕麦 40g/per",
-     "name": "🍚 燕麦",
+     "name": "燕麦",
      "qty": 40,
      "qtyMax": 40,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     }
    ],
@@ -7369,9 +7374,9 @@
     {
      "raw": "面包片（两片）",
      "name": "面包片",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "片",
      "perServing": false,
      "optional": false
     }
@@ -7443,7 +7448,7 @@
     },
     {
      "raw": "全脂牛奶/奶油 10g",
-     "name": "全脂牛奶/奶油",
+     "name": "全脂牛奶",
      "qty": 10,
      "qtyMax": 10,
      "unit": "g",
@@ -7545,7 +7550,7 @@
      "name": "手抓饼",
      "qty": 1,
      "qtyMax": 1,
-     "unit": null,
+     "unit": "份",
      "perServing": false,
      "optional": false
     },
@@ -7815,10 +7820,10 @@
    "amounts": [
     {
      "raw": "鸡蛋两只",
-     "name": "鸡蛋两只",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "鸡蛋",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "只",
      "perServing": false,
      "optional": false
     },
@@ -8531,7 +8536,7 @@
     },
     {
      "raw": "葱约 2 cm 长的一段。",
-     "name": "葱约",
+     "name": "葱",
      "qty": 2,
      "qtyMax": 2,
      "unit": null,
@@ -8540,10 +8545,10 @@
     },
     {
      "raw": "蒜半瓣，约一个指甲盖大小。",
-     "name": "蒜半瓣",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "蒜",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "瓣",
      "perServing": false,
      "optional": false
     },
@@ -8576,7 +8581,7 @@
     },
     {
      "raw": "鸡精约 1 g，参考估算值。",
-     "name": "鸡精约",
+     "name": "鸡精",
      "qty": 1,
      "qtyMax": 1,
      "unit": "g",
@@ -8594,7 +8599,7 @@
     },
     {
      "raw": "开水约 1～2 L，用于浸泡西红柿，以能够浸没西红柿为准。",
-     "name": "开水约",
+     "name": "开水",
      "qty": 1,
      "qtyMax": 2,
      "unit": "L",
@@ -8603,7 +8608,7 @@
     },
     {
      "raw": "西红柿建议选择较大的成熟果实，单个大小可参考大号好丽友派。300～600 g 为根据常见大果番茄规格得到的参考范围，并非实际称重值。",
-     "name": "西红柿建议选择较大的成熟果实",
+     "name": "西红柿",
      "qty": 300,
      "qtyMax": 600,
      "unit": "g",
@@ -8613,15 +8618,15 @@
     {
      "raw": "家庭制作时，食盐与鸡精使用同一把小盐匙，每平匙约能盛装 2 g 食盐。",
      "name": "家庭制作时",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": "g",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "把",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "食盐的家庭用量为 1～1.5 平匙，约 2～3 g。",
-     "name": "食盐的家庭用量为",
+     "name": "食盐",
      "qty": 1,
      "qtyMax": 1.5,
      "unit": null,
@@ -8630,16 +8635,17 @@
     },
     {
      "raw": "鸡精的家庭用量为同一把小盐匙约七成至九成的容量。由于鸡精与食盐的颗粒大小和密度不同，约 1 g 仅为换算参考，尚未经过称重验证。",
-     "name": "鸡精的家庭用量为同一把小盐匙约七成至九成的容量。由于鸡精与食盐的颗粒大小和密度不同",
+     "name": "鸡精的家庭用量为同",
      "qty": 1,
      "qtyMax": 1,
-     "unit": "g",
+     "unit": "把",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "鸡精和生抽都含有一定盐分，因此食盐应分次加入，根据实际咸淡调整。",
-     "name": "鸡精和生抽都含有一定盐分",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -8648,10 +8654,11 @@
     },
     {
      "raw": "预估热量以 450 g 西红柿、17.5 ml 食用油及其余调味料计算，为整锅酱汁的近似值，不包含搭配的面食。",
-     "name": "预估热量以",
-     "qty": 450,
-     "qtyMax": 450,
-     "unit": "g",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     }
@@ -9009,9 +9016,9 @@
     {
      "raw": "油 = （要烙饼的张数 * 10ml）",
      "name": "油",
-     "qty": 10,
-     "qtyMax": 10,
-     "unit": "ml",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
@@ -9263,9 +9270,9 @@
     {
      "raw": "糖：50g（单晶冰糖约 15 块，或等重白砂糖。**基准比例**：每 1000g 肉对应 50g 糖，可根据个人口味增减 10g）",
      "name": "糖",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "qty": 50,
+     "qtyMax": 50,
+     "unit": "g",
      "perServing": false,
      "optional": false
     }
@@ -9941,25 +9948,26 @@
    "amounts": [
     {
      "raw": "125ml 淡奶油(whipping cream, 35% M.E)",
-     "name": "125ml 淡奶油(whipping cream",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "淡奶油",
+     "qty": 125,
+     "qtyMax": 125,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "250ml 椰树牌椰汁",
-     "name": "250ml 椰树牌椰汁",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "椰树牌椰汁",
+     "qty": 250,
+     "qtyMax": 250,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "35ml espresso 意式浓缩（个人不推荐用 fruity 的咖啡豆）",
-     "name": "35ml espresso 意式浓缩",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -9968,19 +9976,19 @@
     },
     {
      "raw": "50ml 椰子水（推荐 vita coco coconut water，有条件可以敲一个椰子）",
-     "name": "50ml 椰子水（推荐 vita coco coconut water",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "椰子水",
+     "qty": 50,
+     "qtyMax": 50,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "10g 吉利丁",
-     "name": "10g 吉利丁",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "吉利丁",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "g",
      "perServing": false,
      "optional": false
     },
@@ -10767,7 +10775,7 @@
     },
     {
      "raw": "低筋面粉或普通面粉 40g",
-     "name": "低筋面粉或普通面粉",
+     "name": "低筋面粉",
      "qty": 40,
      "qtyMax": 40,
      "unit": "g",
@@ -10991,7 +10999,7 @@
    "amounts": [
     {
      "raw": "蛋挞皮 品牌不限 整包蛋挞皮约为 30 只",
-     "name": "蛋挞皮 品牌不限 整包蛋挞皮约为",
+     "name": "蛋挞皮",
      "qty": 30,
      "qtyMax": 30,
      "unit": "只",
@@ -11644,7 +11652,7 @@
     },
     {
      "raw": "糯米粉 a 50g",
-     "name": "糯米粉 a",
+     "name": "糯米粉a",
      "qty": 50,
      "qtyMax": 50,
      "unit": "g",
@@ -11653,7 +11661,7 @@
     },
     {
      "raw": "糯米粉 b 75g",
-     "name": "糯米粉 b",
+     "name": "糯米粉b",
      "qty": 75,
      "qtyMax": 75,
      "unit": "g",
@@ -11944,7 +11952,7 @@
    "amounts": [
     {
      "raw": "草莓糖浆:",
-     "name": "草莓糖浆",
+     "name": "草莓糖浆:",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -11989,7 +11997,7 @@
     },
     {
      "raw": "冰淇淋底料:",
-     "name": "冰淇淋底料",
+     "name": "冰淇淋底料:",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -12368,10 +12376,10 @@
    "amounts": [
     {
      "raw": "3 个鸡蛋",
-     "name": "3 个鸡蛋",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "鸡蛋",
+     "qty": 3,
+     "qtyMax": 3,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -12742,10 +12750,10 @@
    "amounts": [
     {
      "raw": "一块青柠（切成两个半块）",
-     "name": "一块青柠",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "青柠",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "块",
      "perServing": false,
      "optional": false
     },
@@ -13412,9 +13420,9 @@
     {
      "raw": "苹果 1/2 个",
      "name": "苹果",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -13620,7 +13628,7 @@
      "name": "冰块",
      "qty": 2,
      "qtyMax": 2,
-     "unit": null,
+     "unit": "块",
      "perServing": false,
      "optional": false
     },
@@ -13636,9 +13644,9 @@
     {
      "raw": "葡萄柚 1/2 粒",
      "name": "葡萄柚",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "粒",
      "perServing": false,
      "optional": false
     },
@@ -14159,7 +14167,7 @@
     },
     {
      "raw": "熟透的牛油果 1 个",
-     "name": "熟透的牛油果",
+     "name": "牛油果",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
@@ -14277,10 +14285,11 @@
    "amounts": [
     {
      "raw": "基于茉莉绿茶版本准备，一杯分量，约 380 毫升",
-     "name": "基于茉莉绿茶版本准备",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": "杯",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
@@ -14322,7 +14331,8 @@
     },
     {
      "raw": "腌制百香果部分（因为量小不好配置，这里是两次的分量）",
-     "name": "腌制百香果部分（因为量小不好配置",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -15627,7 +15637,7 @@
    "ingredients": [
     "鸭肉",
     "啤酒",
-    "32 厘米以上的炒锅一个(锅太小难炒",
+    "32 厘米以上的炒锅一个",
     "青椒",
     "红椒",
     "大蒜",
@@ -15662,10 +15672,10 @@
    "amounts": [
     {
      "raw": "鸭肉（半只,1 kg,让市场老板剁成小块）",
-     "name": "鸭肉（半只",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": "kg",
+     "name": "鸭肉",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "只",
      "perServing": false,
      "optional": false
     },
@@ -16150,10 +16160,10 @@
     },
     {
      "raw": "葱花（一根,约 20g）",
-     "name": "葱花（一根",
-     "qty": 20,
-     "qtyMax": 20,
-     "unit": "g",
+     "name": "葱花",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
@@ -16195,7 +16205,7 @@
     },
     {
      "raw": "葱姜末（姜 3-4 片约 30g, 取上面一根葱花中的葱白部分即可）",
-     "name": "葱姜末（姜",
+     "name": "葱姜末",
      "qty": 3,
      "qtyMax": 4,
      "unit": "片",
@@ -16346,52 +16356,52 @@
    "amounts": [
     {
      "raw": "盐量 = 兔肉斤数 * 2 克",
-     "name": "盐量",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": "克",
+     "name": "盐",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "味精量 = 兔肉斤数 * 1 克",
-     "name": "味精量",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": "克",
+     "name": "味精",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "蚝油量 = 兔肉斤数 * 5 克",
-     "name": "蚝油量",
-     "qty": 5,
-     "qtyMax": 5,
-     "unit": "克",
+     "name": "蚝油",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "料酒量 = 兔肉斤数 * 10 克",
-     "name": "料酒量",
-     "qty": 10,
-     "qtyMax": 10,
-     "unit": "克",
+     "name": "料酒",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "油量 = 兔肉斤数 * 0.9 ～ 1 升",
-     "name": "油量",
-     "qty": 0.9,
-     "qtyMax": 1,
-     "unit": "升",
+     "name": "油",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "蒜量 = 兔肉斤数 * 二分之一头蒜",
-     "name": "蒜量",
+     "name": "蒜",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -16400,7 +16410,7 @@
     },
     {
      "raw": "姜量 = 蒜量",
-     "name": "姜量",
+     "name": "姜",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -16409,16 +16419,16 @@
     },
     {
      "raw": "小葱/大葱/洋葱总量 = 兔肉斤数 * 15 克",
-     "name": "小葱/大葱/洋葱总量",
-     "qty": 15,
-     "qtyMax": 15,
-     "unit": "克",
+     "name": "小葱",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "干辣椒量 = 辣椒段的总体积等于兔肉的总体积",
-     "name": "干辣椒量",
+     "name": "干辣椒",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -16427,7 +16437,7 @@
     },
     {
      "raw": "青花椒量 = 3 斤兔肉对应吃饭用的小碗，一整碗花椒",
-     "name": "青花椒量",
+     "name": "青花椒",
      "qty": 3,
      "qtyMax": 3,
      "unit": "斤",
@@ -16436,16 +16446,16 @@
     },
     {
      "raw": "八角量 = 兔肉斤数 * 1 粒",
-     "name": "八角量",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": "粒",
+     "name": "八角",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "桂皮量 = 兔肉斤数 * 大拇指长短的一块",
-     "name": "桂皮量",
+     "name": "桂皮",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -16454,16 +16464,16 @@
     },
     {
      "raw": "香叶量 = 兔肉斤数 * 5 片",
-     "name": "香叶量",
-     "qty": 5,
-     "qtyMax": 5,
-     "unit": "片",
+     "name": "香叶",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "山奈量 = 兔肉斤数 * 黄豆大小的一块",
-     "name": "山奈量",
+     "name": "山奈",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -16472,28 +16482,28 @@
     },
     {
      "raw": "白蔻量 = 兔肉斤数 * 2 颗",
-     "name": "白蔻量",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": "颗",
+     "name": "白蔻",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "小茴香量 = 兔肉斤数 * 15 克",
-     "name": "小茴香量",
-     "qty": 15,
-     "qtyMax": 15,
-     "unit": "克",
+     "name": "小茴香",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "白芝麻量 = 兔肉斤数 * 25 克",
-     "name": "白芝麻量",
-     "qty": 25,
-     "qtyMax": 25,
-     "unit": "克",
+     "name": "白芝麻",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     }
@@ -16939,7 +16949,7 @@
     },
     {
      "raw": "清水 足量（需要没过所有肉类）",
-     "name": "清水 足量",
+     "name": "清水足",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -17155,7 +17165,7 @@
      "name": "姜",
      "qty": 1,
      "qtyMax": 1,
-     "unit": null,
+     "unit": "块",
      "perServing": false,
      "optional": false
     },
@@ -17738,19 +17748,21 @@
    "amounts": [
     {
      "raw": "1 汤匙 = 15ml",
-     "name": "1 汤匙",
-     "qty": 15,
-     "qtyMax": 15,
-     "unit": "ml",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "1 茶匙 = 5ml",
-     "name": "1 茶匙",
-     "qty": 5,
-     "qtyMax": 5,
-     "unit": "ml",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
@@ -17784,9 +17796,9 @@
     {
      "raw": "盐 1/4 茶匙",
      "name": "盐",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.25,
+     "qtyMax": 0.25,
+     "unit": "茶匙",
      "perServing": false,
      "optional": false
     },
@@ -17820,9 +17832,9 @@
     {
      "raw": "生抽 1/2 茶匙",
      "name": "生抽",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "茶匙",
      "perServing": false,
      "optional": false
     },
@@ -18346,10 +18358,10 @@
    "amounts": [
     {
      "raw": "鸭肉半只（约 1kg）",
-     "name": "鸭肉半只（约",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": "kg",
+     "name": "鸭肉",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "只",
      "perServing": false,
      "optional": false
     },
@@ -18561,10 +18573,10 @@
    "amounts": [
     {
      "raw": "五花肉的用量为 0.5 斤/男人 0.3 斤/女人 （正宗回锅肉使用二刀肉[俗称：臀尖]制作，肉质坚实，肥瘦合适）",
-     "name": "五花肉的用量为 0.5 斤/男人 0.3 斤/女人 （正宗回锅肉使用二刀肉[俗称",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "五花肉",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "斤",
      "perServing": false,
      "optional": false
     },
@@ -18588,10 +18600,10 @@
     },
     {
      "raw": "青红椒（根据受辣程度选择, 0-30g）*注：不建议使用肉厚的菜椒",
-     "name": "青红椒（根据受辣程度选择",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "青红椒",
+     "qty": 0,
+     "qtyMax": 30,
+     "unit": "g",
      "perServing": false,
      "optional": false
     },
@@ -19120,7 +19132,7 @@
     },
     {
      "raw": "水 ≥30 mL",
-     "name": "水 ≥",
+     "name": "水",
      "qty": 30,
      "qtyMax": 30,
      "unit": "mL",
@@ -19281,7 +19293,7 @@
     },
     {
      "raw": "培根或其他肉类 100-125g",
-     "name": "培根或其他肉类",
+     "name": "培根",
      "qty": 100,
      "qtyMax": 125,
      "unit": "g",
@@ -19326,10 +19338,10 @@
     },
     {
      "raw": "大蒜半瓣，切碎",
-     "name": "大蒜半瓣",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "大蒜",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "瓣",
      "perServing": false,
      "optional": false
     }
@@ -19500,9 +19512,9 @@
     {
      "raw": "生姜 = 半斤 (250g)",
      "name": "生姜",
-     "qty": 250,
-     "qtyMax": 250,
-     "unit": "g",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "斤",
      "perServing": false,
      "optional": false
     },
@@ -19820,83 +19832,83 @@
    "amounts": [
     {
      "raw": "牛肉用量为 250 g/人",
-     "name": "牛肉用量为",
+     "name": "牛肉",
      "qty": 250,
      "qtyMax": 250,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "青椒用量为 2 颗/人, 每颗 100g",
-     "name": "青椒用量为",
+     "name": "青椒",
      "qty": 2,
      "qtyMax": 2,
      "unit": "颗",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "孜然用量为 20 g/人",
-     "name": "孜然用量为",
+     "name": "孜然",
      "qty": 20,
      "qtyMax": 20,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "小米椒用量为 3 颗/人, 每颗 5g",
-     "name": "小米椒用量为",
+     "name": "小米椒",
      "qty": 3,
      "qtyMax": 3,
      "unit": "颗",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "生抽酱油用量为 20 ml/人",
-     "name": "生抽酱油用量为",
+     "name": "生抽酱油",
      "qty": 20,
      "qtyMax": 20,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "淀粉用量为 10g/人",
-     "name": "淀粉用量为",
+     "name": "淀粉",
      "qty": 10,
      "qtyMax": 10,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "油用量为 15ml/人",
-     "name": "油用量为",
+     "name": "油",
      "qty": 15,
      "qtyMax": 15,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "盐量用量为 3 g/人",
-     "name": "盐量用量为",
+     "name": "盐",
      "qty": 3,
      "qtyMax": 3,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "葱用量为 1 根/人, 每颗 20g",
-     "name": "葱用量为",
+     "name": "葱",
      "qty": 1,
      "qtyMax": 1,
      "unit": "根",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     }
    ],
@@ -20186,7 +20198,8 @@
     },
     {
      "raw": "可选配料",
-     "name": "可选配料",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -20582,7 +20595,7 @@
     },
     {
      "raw": "蒜苗（约 200g，喜欢吃的可以多放）",
-     "name": "蒜苗（约",
+     "name": "蒜苗",
      "qty": 200,
      "qtyMax": 200,
      "unit": "g",
@@ -20654,7 +20667,7 @@
     },
     {
      "raw": "烧烤料或孜然粉 10g（可选）",
-     "name": "烧烤料或孜然粉",
+     "name": "烧烤料",
      "qty": 10,
      "qtyMax": 10,
      "unit": "g",
@@ -20947,7 +20960,7 @@
     },
     {
      "raw": "五花肉/瘦肉 200g",
-     "name": "五花肉/瘦肉",
+     "name": "五花肉",
      "qty": 200,
      "qtyMax": 200,
      "unit": "g",
@@ -21622,56 +21635,56 @@
    "amounts": [
     {
      "raw": "牛肉用量为 250 g/人",
-     "name": "牛肉用量为",
+     "name": "牛肉",
      "qty": 250,
      "qtyMax": 250,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "葱的用量为 0.5 根/人",
-     "name": "葱的用量为",
+     "name": "葱",
      "qty": 0.5,
      "qtyMax": 0.5,
      "unit": "根",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "姜的用量为 1 个/人",
-     "name": "姜的用量为",
+     "name": "姜",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "盐的用量为 3 g/人",
-     "name": "盐的用量为",
+     "name": "盐",
      "qty": 3,
      "qtyMax": 3,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "糖的用量为 1.5 g/人",
-     "name": "糖的用量为",
+     "name": "糖",
      "qty": 1.5,
      "qtyMax": 1.5,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "酱油的用量为 9 ml/人",
-     "name": "酱油的用量为",
+     "name": "酱油",
      "qty": 9,
      "qtyMax": 9,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     }
    ],
@@ -21987,7 +22000,7 @@
    "amounts": [
     {
      "raw": "番茄🍅 4 个",
-     "name": "番茄🍅",
+     "name": "番茄",
      "qty": 4,
      "qtyMax": 4,
      "unit": "个",
@@ -22014,10 +22027,10 @@
     },
     {
      "raw": "Masala 粉一包 50g",
-     "name": "Masala 粉一包",
-     "qty": 50,
-     "qtyMax": 50,
-     "unit": "g",
+     "name": "Masala粉",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "包",
      "perServing": false,
      "optional": false
     },
@@ -22159,7 +22172,7 @@
    "amounts": [
     {
      "raw": "带脚、爪猪前肘: 一个（大约二斤五两 = 1250 克）",
-     "name": "带脚、爪猪前肘",
+     "name": "猪前肘",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
@@ -22653,7 +22666,7 @@
      "name": "桂皮",
      "qty": 1,
      "qtyMax": 1,
-     "unit": null,
+     "unit": "块",
      "perServing": false,
      "optional": false
     },
@@ -23030,65 +23043,65 @@
    "amounts": [
     {
      "raw": "鸡腿肉用量通常来说为 1-2 个/人",
-     "name": "鸡腿肉用量通常来说为",
+     "name": "鸡腿肉",
      "qty": 1,
      "qtyMax": 2,
      "unit": "个",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "盐用量为 2 g/人",
-     "name": "盐用量为",
+     "name": "盐",
      "qty": 2,
      "qtyMax": 2,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "黑胡椒用量为 0.5 g/人",
-     "name": "黑胡椒用量为",
+     "name": "黑胡椒",
      "qty": 0.5,
      "qtyMax": 0.5,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "橄榄油用量为 5 ml/人",
-     "name": "橄榄油用量为",
+     "name": "橄榄油",
      "qty": 5,
      "qtyMax": 5,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "蒜用量为 1 瓣/人",
-     "name": "蒜用量为",
+     "name": "蒜",
      "qty": 1,
      "qtyMax": 1,
      "unit": "瓣",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "柠檬汁用量为 5ml/人",
-     "name": "柠檬汁用量为",
+     "name": "柠檬汁",
      "qty": 5,
      "qtyMax": 5,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "欧芹用量为 1 根/人",
-     "name": "欧芹用量为",
+     "name": "欧芹",
      "qty": 1,
      "qtyMax": 1,
      "unit": "根",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     }
    ],
@@ -23161,16 +23174,16 @@
    "amounts": [
     {
      "raw": "两个火枪腿的鸡肉（这大约是 1kg ）",
-     "name": "两个火枪腿的鸡肉",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "火枪腿的鸡肉",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "土豆 2 个适中大小：750g",
-     "name": "土豆 2 个适中大小",
+     "name": "土豆",
      "qty": 750,
      "qtyMax": 750,
      "unit": "g",
@@ -23188,10 +23201,10 @@
     },
     {
      "raw": "菜椒甜椒各一个，各 50g",
-     "name": "菜椒甜椒各一个",
-     "qty": 50,
-     "qtyMax": 50,
-     "unit": "g",
+     "name": "菜椒甜椒各",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -23405,15 +23418,15 @@
     {
      "raw": "洋葱 （半个）",
      "name": "洋葱",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "生抽 75g = 15g * 5",
-     "name": "生抽 75g",
+     "name": "生抽",
      "qty": 15,
      "qtyMax": 15,
      "unit": "g",
@@ -23422,7 +23435,7 @@
     },
     {
      "raw": "蚝油 30g = 15g * 2",
-     "name": "蚝油 30g",
+     "name": "蚝油",
      "qty": 15,
      "qtyMax": 15,
      "unit": "g",
@@ -23773,6 +23786,33 @@
      "name": "蘸料",
      "qty": 5,
      "qtyMax": 5,
+     "unit": "克",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "蘸料：辣椒油 5 克、生抽 10 克、蒜蓉 5 克、香油 2 克。",
+     "name": "生抽",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "克",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "蘸料：辣椒油 5 克、生抽 10 克、蒜蓉 5 克、香油 2 克。",
+     "name": "蒜蓉",
+     "qty": 5,
+     "qtyMax": 5,
+     "unit": "克",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "蘸料：辣椒油 5 克、生抽 10 克、蒜蓉 5 克、香油 2 克。",
+     "name": "香油",
+     "qty": 2,
+     "qtyMax": 2,
      "unit": "克",
      "perServing": false,
      "optional": false
@@ -24227,10 +24267,10 @@
     },
     {
      "raw": "蒜半头",
-     "name": "蒜半头",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "蒜",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "头",
      "perServing": false,
      "optional": false
     },
@@ -25334,7 +25374,7 @@
    "amounts": [
     {
      "raw": "里脊肉的用量为 300g",
-     "name": "里脊肉的用量为",
+     "name": "里脊肉",
      "qty": 300,
      "qtyMax": 300,
      "unit": "g",
@@ -26116,7 +26156,7 @@
      "name": "桂皮",
      "qty": 1,
      "qtyMax": 1,
-     "unit": null,
+     "unit": "块",
      "perServing": false,
      "optional": false
     },
@@ -26493,10 +26533,10 @@
     },
     {
      "raw": "老抽 半汤匙",
-     "name": "老抽 半汤匙",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "老抽",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "汤匙",
      "perServing": false,
      "optional": false
     },
@@ -26511,10 +26551,10 @@
     },
     {
      "raw": "白糖 半汤匙",
-     "name": "白糖 半汤匙",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "白糖",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "汤匙",
      "perServing": false,
      "optional": false
     },
@@ -26633,47 +26673,47 @@
    "amounts": [
     {
      "raw": "鸡翅用量为 3-4 个/人",
-     "name": "鸡翅用量为",
+     "name": "鸡翅",
      "qty": 3,
      "qtyMax": 4,
      "unit": "个",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "盐的用量为 2 g/人",
-     "name": "盐的用量为",
+     "name": "盐",
      "qty": 2,
      "qtyMax": 2,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "黑胡椒粉的用量为 1 g/人",
-     "name": "黑胡椒粉的用量为",
+     "name": "黑胡椒粉",
      "qty": 1,
      "qtyMax": 1,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "酱油的用量为 3 ml/人",
-     "name": "酱油的用量为",
+     "name": "酱油",
      "qty": 3,
      "qtyMax": 3,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "料酒的用量为 3 ml/人",
-     "name": "料酒的用量为",
+     "name": "料酒",
      "qty": 3,
      "qtyMax": 3,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     }
    ],
@@ -26826,10 +26866,10 @@
     },
     {
      "raw": "盐 25g（注：若计划喝煮羊排的汤，则此处的盐在炖煮步骤中省略，在最后的煎烤步骤中加入）",
-     "name": "盐 25g（注",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "盐",
+     "qty": 25,
+     "qtyMax": 25,
+     "unit": "g",
      "perServing": false,
      "optional": false
     },
@@ -27235,6 +27275,15 @@
      "optional": false
     },
     {
+     "raw": "主料:猪皮 1kg、水 4kg",
+     "name": "水",
+     "qty": 4,
+     "qtyMax": 4,
+     "unit": "kg",
+     "perServing": false,
+     "optional": false
+    },
+    {
      "raw": "调料：盐 13g、味精 10g、鸡精 15g、生抽 50ml、老抽 20ml、葱 10g、葱 10g、姜片 20g",
      "name": "调料",
      "qty": 13,
@@ -27244,10 +27293,82 @@
      "optional": false
     },
     {
+     "raw": "调料：盐 13g、味精 10g、鸡精 15g、生抽 50ml、老抽 20ml、葱 10g、葱 10g、姜片 20g",
+     "name": "味精",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "g",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "调料：盐 13g、味精 10g、鸡精 15g、生抽 50ml、老抽 20ml、葱 10g、葱 10g、姜片 20g",
+     "name": "鸡精",
+     "qty": 15,
+     "qtyMax": 15,
+     "unit": "g",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "调料：盐 13g、味精 10g、鸡精 15g、生抽 50ml、老抽 20ml、葱 10g、葱 10g、姜片 20g",
+     "name": "生抽",
+     "qty": 50,
+     "qtyMax": 50,
+     "unit": "ml",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "调料：盐 13g、味精 10g、鸡精 15g、生抽 50ml、老抽 20ml、葱 10g、葱 10g、姜片 20g",
+     "name": "老抽",
+     "qty": 20,
+     "qtyMax": 20,
+     "unit": "ml",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "调料：盐 13g、味精 10g、鸡精 15g、生抽 50ml、老抽 20ml、葱 10g、葱 10g、姜片 20g",
+     "name": "葱",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "g",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "调料：盐 13g、味精 10g、鸡精 15g、生抽 50ml、老抽 20ml、葱 10g、葱 10g、姜片 20g",
+     "name": "葱",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "g",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "调料：盐 13g、味精 10g、鸡精 15g、生抽 50ml、老抽 20ml、葱 10g、葱 10g、姜片 20g",
+     "name": "姜片",
+     "qty": 20,
+     "qtyMax": 20,
+     "unit": "g",
+     "perServing": false,
+     "optional": false
+    },
+    {
      "raw": "香料包：八角 10g、花椒 5g",
      "name": "香料包",
      "qty": 10,
      "qtyMax": 10,
+     "unit": "g",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "香料包：八角 10g、花椒 5g",
+     "name": "花椒",
+     "qty": 5,
+     "qtyMax": 5,
      "unit": "g",
      "perServing": false,
      "optional": false
@@ -27333,7 +27454,7 @@
    "amounts": [
     {
      "raw": "猪排骨或者五花肉（总共） 1500 克",
-     "name": "猪排骨或者五花肉",
+     "name": "猪排骨",
      "qty": 1500,
      "qtyMax": 1500,
      "unit": "克",
@@ -27792,7 +27913,7 @@
      "name": "生姜",
      "qty": 1,
      "qtyMax": 1,
-     "unit": null,
+     "unit": "块",
      "perServing": false,
      "optional": false
     },
@@ -28587,7 +28708,7 @@
     },
     {
      "raw": "酸奶或牛奶 5ml（可选）",
-     "name": "酸奶或牛奶",
+     "name": "酸奶",
      "qty": 5,
      "qtyMax": 5,
      "unit": "ml",
@@ -28881,7 +29002,7 @@
     },
     {
      "raw": "土豆或南瓜 150g",
-     "name": "土豆或南瓜",
+     "name": "土豆",
      "qty": 150,
      "qtyMax": 150,
      "unit": "g",
@@ -29447,10 +29568,10 @@
     },
     {
      "raw": "葱半根",
-     "name": "葱半根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "葱",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
@@ -29611,9 +29732,9 @@
     {
      "raw": "猪五花肉：1000g（约 2 斤）。*注：生肉烹饪后缩水脱脂严重，此分量最终出肉量约满足 2-3 人正常饭量。如仅 1 人食用，建议所有食材剂量减半。*",
      "name": "猪五花肉",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "斤",
      "perServing": false,
      "optional": false
     },
@@ -29955,7 +30076,7 @@
     },
     {
      "raw": "鹌鹑蛋（可选，没有鹌鹑蛋，可以用同等重量的鸡蛋代替）：0-2 个",
-     "name": "鹌鹑蛋（可选",
+     "name": "鹌鹑蛋",
      "qty": 0,
      "qtyMax": 2,
      "unit": "个",
@@ -30202,7 +30323,7 @@
     },
     {
      "raw": "黄酒或料酒 35ml",
-     "name": "黄酒或料酒",
+     "name": "黄酒",
      "qty": 35,
      "qtyMax": 35,
      "unit": "ml",
@@ -30562,10 +30683,11 @@
     },
     {
      "raw": "当归：2g",
-     "name": "当归",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": "g",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
@@ -30589,10 +30711,11 @@
     },
     {
      "raw": "当归：2g",
-     "name": "当归",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": "g",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
@@ -31906,7 +32029,7 @@
    "amounts": [
     {
      "raw": "荷兰豆大约 50 个",
-     "name": "荷兰豆大约",
+     "name": "荷兰豆",
      "qty": 50,
      "qtyMax": 50,
      "unit": "个",
@@ -31915,7 +32038,7 @@
     },
     {
      "raw": "腊肠约 100 g",
-     "name": "腊肠约",
+     "name": "腊肠",
      "qty": 100,
      "qtyMax": 100,
      "unit": "g",
@@ -32032,19 +32155,19 @@
     },
     {
      "raw": "白萝卜一根",
-     "name": "白萝卜一根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "白萝卜",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "大葱一根",
-     "name": "大葱一根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "大葱",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
@@ -32068,7 +32191,7 @@
     },
     {
      "raw": "料酒或者黄酒 30ml-40ml",
-     "name": "料酒或者黄酒",
+     "name": "料酒",
      "qty": 30,
      "qtyMax": 30,
      "unit": "ml",
@@ -32583,19 +32706,21 @@
    "amounts": [
     {
      "raw": "1 汤匙 = 15ml",
-     "name": "1 汤匙",
-     "qty": 15,
-     "qtyMax": 15,
-     "unit": "ml",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "1 茶匙 = 5ml",
-     "name": "1 茶匙",
-     "qty": 5,
-     "qtyMax": 5,
-     "unit": "ml",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     }
@@ -33043,7 +33168,7 @@
     },
     {
      "raw": "酒（任选其一）：",
-     "name": "酒",
+     "name": "酒：",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -33229,10 +33354,10 @@
     },
     {
      "raw": "葱一根，姜四片，料酒",
-     "name": "葱一根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "葱",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
@@ -33247,19 +33372,19 @@
     },
     {
      "raw": "八角一个（半）",
-     "name": "八角一个",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "八角",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "香叶两片",
-     "name": "香叶两片",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "香叶",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "片",
      "perServing": false,
      "optional": false
     },
@@ -33283,7 +33408,7 @@
     },
     {
      "raw": "白糖 or 冰糖",
-     "name": "白糖 or 冰糖",
+     "name": "白糖",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -33310,16 +33435,17 @@
     },
     {
      "raw": "土豆两三个（看喜好，锅能盛了为准）",
-     "name": "土豆两三个（看喜好",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "土豆",
+     "qty": 2,
+     "qtyMax": 3,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "西红柿拳头大小中等个头两三个",
-     "name": "西红柿拳头大小中等个头两三个",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -33328,10 +33454,10 @@
     },
     {
      "raw": "比拳头大一点的洋葱一个",
-     "name": "比拳头大一点的洋葱一个",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "洋葱",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     }
@@ -34057,10 +34183,10 @@
    "amounts": [
     {
      "raw": "鸡三到四个人的量是四斤，人多可以依次累加",
-     "name": "鸡三到四个人的量是四斤",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "鸡三到四个人",
+     "qty": 4,
+     "qtyMax": 4,
+     "unit": "斤",
      "perServing": false,
      "optional": false
     },
@@ -34075,10 +34201,10 @@
     },
     {
      "raw": "姜手指头大小两个",
-     "name": "姜手指头大小两个",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "姜手指头大小",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -34093,10 +34219,10 @@
     },
     {
      "raw": "蒜苗三根",
-     "name": "蒜苗三根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "蒜苗",
+     "qty": 3,
+     "qtyMax": 3,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
@@ -34111,28 +34237,28 @@
     },
     {
      "raw": "大蒜两个",
-     "name": "大蒜两个",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "大蒜",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "土豆两个",
-     "name": "土豆两个",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "土豆",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "菜籽油两斤，开始炸鸡会用很多",
-     "name": "菜籽油两斤",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "菜籽油",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "斤",
      "perServing": false,
      "optional": false
     },
@@ -34232,7 +34358,7 @@
    "amounts": [
     {
      "raw": "青椒的数量 = 份数 * 3 个。",
-     "name": "青椒的数量",
+     "name": "青椒",
      "qty": 3,
      "qtyMax": 3,
      "unit": "个",
@@ -34241,7 +34367,7 @@
     },
     {
      "raw": "肉量 = 份数 * 200g。",
-     "name": "肉量",
+     "name": "肉",
      "qty": 200,
      "qtyMax": 200,
      "unit": "g",
@@ -34250,7 +34376,7 @@
     },
     {
      "raw": "盐量 = 份数 * 3g。",
-     "name": "盐量",
+     "name": "盐",
      "qty": 3,
      "qtyMax": 3,
      "unit": "g",
@@ -34628,10 +34754,10 @@
     },
     {
      "raw": "葱半根",
-     "name": "葱半根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "葱",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
@@ -35200,10 +35326,10 @@
     },
     {
      "raw": "猪肉馅 250g（肥瘦比例 3:7）",
-     "name": "猪肉馅 250g（肥瘦比例 3",
-     "qty": 7,
-     "qtyMax": 7,
-     "unit": null,
+     "name": "猪肉馅",
+     "qty": 250,
+     "qtyMax": 250,
+     "unit": "g",
      "perServing": false,
      "optional": false
     },
@@ -35221,7 +35347,7 @@
      "name": "生姜",
      "qty": 1,
      "qtyMax": 1,
-     "unit": null,
+     "unit": "块",
      "perServing": false,
      "optional": false
     },
@@ -35496,7 +35622,7 @@
     },
     {
      "raw": "青椒的数量 = 份数 * 5 个",
-     "name": "青椒的数量",
+     "name": "青椒",
      "qty": 5,
      "qtyMax": 5,
      "unit": "个",
@@ -35505,7 +35631,7 @@
     },
     {
      "raw": "肉量 = 份数 * 100g",
-     "name": "肉量",
+     "name": "肉",
      "qty": 100,
      "qtyMax": 100,
      "unit": "g",
@@ -35514,7 +35640,7 @@
     },
     {
      "raw": "盐量 = 份数 * 3g",
-     "name": "盐量",
+     "name": "盐",
      "qty": 3,
      "qtyMax": 3,
      "unit": "g",
@@ -35858,19 +35984,19 @@
    "amounts": [
     {
      "raw": "五花肉条（推荐长宽高为 20cm\\*6cm\\*5cm）",
-     "name": "五花肉条（推荐长宽高为",
-     "qty": 20,
-     "qtyMax": 20,
+     "name": "五花肉条",
+     "qty": null,
+     "qtyMax": null,
      "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "生菜一朵",
-     "name": "生菜一朵",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "生菜",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "朵",
      "perServing": false,
      "optional": false
     },
@@ -36002,9 +36128,9 @@
     {
      "raw": "温水(30-40 ℃) 150ml",
      "name": "温水",
-     "qty": 30,
-     "qtyMax": 40,
-     "unit": null,
+     "qty": 150,
+     "qtyMax": 150,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
@@ -36176,10 +36302,10 @@
    "amounts": [
     {
      "raw": "一斤鸡爪",
-     "name": "一斤鸡爪",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "鸡爪",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "斤",
      "perServing": false,
      "optional": false
     },
@@ -36194,10 +36320,10 @@
     },
     {
      "raw": "八角三个",
-     "name": "八角三个",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "八角",
+     "qty": 3,
+     "qtyMax": 3,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -36585,7 +36711,34 @@
     },
     {
      "raw": "小葱、姜、蒜、小米辣 （根据自己口味）",
-     "name": "小葱、姜、蒜、小米辣",
+     "name": "小葱",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "小葱、姜、蒜、小米辣 （根据自己口味）",
+     "name": "姜",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "小葱、姜、蒜、小米辣 （根据自己口味）",
+     "name": "蒜",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "小葱、姜、蒜、小米辣 （根据自己口味）",
+     "name": "小米辣",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -36694,91 +36847,91 @@
    "amounts": [
     {
      "raw": "1 盒内脂豆腐",
-     "name": "1 盒内脂豆腐",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "内脂豆腐",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "盒",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "1 枚咸鸭蛋",
-     "name": "1 枚咸鸭蛋",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "咸鸭蛋",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "枚",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "20-30g 五花肉",
-     "name": "20-30g 五花肉",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "五花肉",
+     "qty": 20,
+     "qtyMax": 30,
+     "unit": "g",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "两瓣大蒜",
-     "name": "两瓣大蒜",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "大蒜",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "瓣",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "2 片生姜",
-     "name": "2 片生姜",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "生姜",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "片",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "5 根小米辣",
-     "name": "5 根小米辣",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "小米辣",
+     "qty": 5,
+     "qtyMax": 5,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "5g 蒜蓉辣酱",
-     "name": "5g 蒜蓉辣酱",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "蒜蓉辣酱",
+     "qty": 5,
+     "qtyMax": 5,
+     "unit": "g",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "20 颗花椒",
-     "name": "20 颗花椒",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "花椒",
+     "qty": 20,
+     "qtyMax": 20,
+     "unit": "颗",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "3g 食盐",
-     "name": "3g 食盐",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "食盐",
+     "qty": 3,
+     "qtyMax": 3,
+     "unit": "g",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "10g 酱油",
-     "name": "10g 酱油",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "酱油",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "g",
      "perServing": false,
      "optional": false
     }
@@ -36888,7 +37041,7 @@
    "amounts": [
     {
      "raw": "青菜共需 455 克，其中油菜、油麦菜、菠菜的比例按自己喜好分配即可",
-     "name": "青菜共需",
+     "name": "青菜",
      "qty": 455,
      "qtyMax": 455,
      "unit": "克",
@@ -36897,7 +37050,7 @@
     },
     {
      "raw": "无骨肉共需 430 克，其中猪肉、牛肉、鸡肉、鱼丸、火腿肠的比例按自己喜好分配即可",
-     "name": "无骨肉共需",
+     "name": "无骨肉",
      "qty": 430,
      "qtyMax": 430,
      "unit": "克",
@@ -37697,7 +37850,7 @@
     },
     {
      "raw": "油量 = 50 克 * 份数",
-     "name": "油量",
+     "name": "油",
      "qty": 50,
      "qtyMax": 50,
      "unit": "克",
@@ -37706,7 +37859,7 @@
     },
     {
      "raw": "盐量 = 10  克  * 份数",
-     "name": "盐量",
+     "name": "盐",
      "qty": 10,
      "qtyMax": 10,
      "unit": "克",
@@ -37834,7 +37987,7 @@
    "amounts": [
     {
      "raw": "牛肉量 = 份数 * 100 克 （视就餐者胃容量和锅容量酌情增减）",
-     "name": "牛肉量",
+     "name": "牛肉",
      "qty": 100,
      "qtyMax": 100,
      "unit": "克",
@@ -37843,25 +37996,25 @@
     },
     {
      "raw": "洋葱量 = 份数 * 1/12 个（即 3 人时约切 1/4 ）",
-     "name": "洋葱量",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "name": "洋葱",
+     "qty": 0.083,
+     "qtyMax": 0.083,
+     "unit": "个",
      "perServing": true,
      "optional": false
     },
     {
      "raw": "菜椒量 = 份数 * 1/12 个（即 3 人时约切 1/4 ）",
-     "name": "菜椒量",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "name": "菜椒",
+     "qty": 0.083,
+     "qtyMax": 0.083,
+     "unit": "个",
      "perServing": true,
      "optional": false
     },
     {
      "raw": "盐量 = 份数 * 1 克",
-     "name": "盐量",
+     "name": "盐",
      "qty": 1,
      "qtyMax": 1,
      "unit": "克",
@@ -38075,20 +38228,20 @@
    "amounts": [
     {
      "raw": "凉皮用量为 300 g/人 向下取整。",
-     "name": "凉皮用量为",
+     "name": "凉皮",
      "qty": 300,
      "qtyMax": 300,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "芝麻酱的用量为 30 g/人 向下取整。",
-     "name": "芝麻酱的用量为",
+     "name": "芝麻酱",
      "qty": 30,
      "qtyMax": 30,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
@@ -38097,7 +38250,16 @@
      "qty": 100,
      "qtyMax": 100,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
+     "optional": false
+    },
+    {
+     "raw": "黄瓜 100g/人、绿豆芽 50g/人。",
+     "name": "绿豆芽",
+     "qty": 50,
+     "qtyMax": 50,
+     "unit": "g",
+     "perServing": true,
      "optional": false
     }
    ],
@@ -38242,7 +38404,8 @@
    "amounts": [
     {
      "raw": "2 人 1 顿 520g（以半成品为准）",
-     "name": "2 人 1 顿 520g",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -38347,7 +38510,7 @@
     },
     {
      "raw": "蛋挞液约 10ml，到达挞皮的 4/5 最佳",
-     "name": "蛋挞液约",
+     "name": "蛋挞液",
      "qty": 10,
      "qtyMax": 10,
      "unit": "ml",
@@ -38569,10 +38732,11 @@
    "amounts": [
     {
      "raw": "每份原料可制作 7.5 kg 火锅底料/火锅老油",
-     "name": "每份原料可制作",
-     "qty": 7.5,
-     "qtyMax": 7.5,
-     "unit": "kg",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     }
@@ -38837,16 +39001,18 @@
    "amounts": [
     {
      "raw": "一般一个人可以食用 7～10 个水饺",
-     "name": "一般一个人可以食用",
-     "qty": 7,
-     "qtyMax": 10,
-     "unit": "个",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "一个水饺约需要本身体积两倍的水（饺子倒入锅内时，水的高度应一至两倍于饺子的高度，即饺子高度为 1，水高度则为 1~2）",
-     "name": "一个水饺约需要本身体积两倍的水（饺子倒入锅内时",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -39007,18 +39173,20 @@
    "amounts": [
     {
      "raw": "一般一个人一顿可以食用 12～20 个馄饨",
-     "name": "一般一个人一顿可以食用",
-     "qty": 12,
-     "qtyMax": 20,
-     "unit": "个",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "当所有馄饨放入电饭煲中时，能刚好没过所有馄饨的水乘以 2~3 倍的水量（一人食用的馄饨约需要 600ml 水量）",
-     "name": "当所有馄饨放入电饭煲中时",
-     "qty": 2,
-     "qtyMax": 3,
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
      "unit": null,
      "perServing": false,
      "optional": false
@@ -39687,7 +39855,7 @@
     },
     {
      "raw": "生姜（大约 20g，切片备用）",
-     "name": "生姜（大约",
+     "name": "生姜",
      "qty": 20,
      "qtyMax": 20,
      "unit": "g",
@@ -39696,7 +39864,7 @@
     },
     {
      "raw": "小葱（大约 15g，打结或切末备用）",
-     "name": "小葱（大约",
+     "name": "小葱",
      "qty": 15,
      "qtyMax": 15,
      "unit": "g",
@@ -39938,7 +40106,7 @@
    "amounts": [
     {
      "raw": "昂刺鱼或者沙光鱼 一条",
-     "name": "昂刺鱼或者沙光鱼",
+     "name": "昂刺鱼",
      "qty": 1,
      "qtyMax": 1,
      "unit": "条",
@@ -40078,37 +40246,37 @@
    "amounts": [
     {
      "raw": "一个鸡蛋",
-     "name": "一个鸡蛋",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "鸡蛋",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "500ml 水",
-     "name": "500ml 水",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "水",
+     "qty": 500,
+     "qtyMax": 500,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "20 克白糖（根据个人口味调整）",
-     "name": "20 克白糖",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "白糖",
+     "qty": 20,
+     "qtyMax": 20,
+     "unit": "克",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "2ml 香油",
-     "name": "2ml 香油",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "香油",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     }
@@ -40193,37 +40361,37 @@
     },
     {
      "raw": "玉米一根（喜欢吃玉米的可以多一根）",
-     "name": "玉米一根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "玉米",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "胡萝卜一根（喜欢吃胡箩卜的可以多一根）",
-     "name": "胡萝卜一根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "胡萝卜",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "大葱小半根",
-     "name": "大葱小半根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "大葱小",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "香葱一根",
-     "name": "香葱一根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "香葱",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
@@ -40394,28 +40562,28 @@
    "amounts": [
     {
      "raw": "盐量 = 猪肉斤数 * 6 克",
-     "name": "盐量",
-     "qty": 6,
-     "qtyMax": 6,
-     "unit": "克",
+     "name": "盐",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "胡椒粉量 = 猪肉斤数 * 2 克",
-     "name": "胡椒粉量",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": "克",
+     "name": "胡椒粉",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "土豆淀粉 = 多少人的用量 * 40 克，本教程以一人用量算",
      "name": "土豆淀粉",
-     "qty": 40,
-     "qtyMax": 40,
-     "unit": "克",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     }
@@ -40547,47 +40715,47 @@
    "amounts": [
     {
      "raw": "牛肉用量为 150 g/人",
-     "name": "牛肉用量为",
+     "name": "牛肉",
      "qty": 150,
      "qtyMax": 150,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "番茄用量为 1 个/人",
-     "name": "番茄用量为",
+     "name": "番茄",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "鸡蛋用量为 1 个/人",
-     "name": "鸡蛋用量为",
+     "name": "鸡蛋",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "盐用量为 2 g/人",
-     "name": "盐用量为",
+     "name": "盐",
      "qty": 2,
      "qtyMax": 2,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "胡椒粉用量为 0.5 g/人",
-     "name": "胡椒粉用量为",
+     "name": "胡椒粉",
      "qty": 0.5,
      "qtyMax": 0.5,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     }
    ],
@@ -41051,25 +41219,8 @@
    "amounts": [
     {
      "raw": "一般一个人可以食用 60ml-110ml 的米。",
-     "name": "一般一个人可以食用",
-     "qty": 60,
-     "qtyMax": 60,
-     "unit": "ml",
-     "perServing": false,
-     "optional": false
-    },
-    {
-     "raw": "水的体积是米饭的体积的 9-12 倍。",
-     "name": "水的体积是米饭的体积的",
-     "qty": 9,
-     "qtyMax": 12,
-     "unit": null,
-     "perServing": false,
-     "optional": false
-    },
-    {
-     "raw": "一碗容量是 500ml。",
-     "name": "一碗容量是 500ml",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -41077,8 +41228,28 @@
      "optional": false
     },
     {
+     "raw": "水的体积是米饭的体积的 9-12 倍。",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "一碗容量是 500ml。",
+     "name": "容量是500ml",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "碗",
+     "perServing": false,
+     "optional": false
+    },
+    {
      "raw": "中断大火加热的最晚时间 T1：1.5  分钟/500ml * 水体积",
-     "name": "中断大火加热的最晚时间 T1",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -41087,7 +41258,8 @@
     },
     {
      "raw": "米粥能够食用的最早时间 Tr：10  分钟/500ml * 水体积",
-     "name": "米粥能够食用的最早时间 Tr",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -41096,19 +41268,21 @@
     },
     {
      "raw": "油的质量 Mo：生米体积 / 10",
-     "name": "油的质量 Mo",
-     "qty": 10,
-     "qtyMax": 10,
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
      "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "冷藏时间 Tc = 生米体积 /10 ml/分钟。",
-     "name": "冷藏时间 Tc",
-     "qty": 10,
-     "qtyMax": 10,
-     "unit": "ml",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     }
@@ -41187,19 +41361,19 @@
    "amounts": [
     {
      "raw": "10g 的干紫菜（喜欢紫菜的可以多放些）",
-     "name": "10g 的干紫菜",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "干紫菜",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "g",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "两个鸡蛋",
-     "name": "两个鸡蛋",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "鸡蛋",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -42118,7 +42292,7 @@
     },
     {
      "raw": "葱、姜、蒜共 15 克",
-     "name": "葱、姜、蒜共",
+     "name": "葱、姜、蒜",
      "qty": 15,
      "qtyMax": 15,
      "unit": "克",
@@ -42429,10 +42603,10 @@
     },
     {
      "raw": "陈皮（一般选用 8-20 年制），一般 1 块陈皮是 3 瓣，取 1 瓣即可",
-     "name": "陈皮（一般选用",
-     "qty": 8,
-     "qtyMax": 20,
-     "unit": null,
+     "name": "陈皮",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "块",
      "perServing": false,
      "optional": false
     },
@@ -42814,15 +42988,15 @@
     {
      "raw": "大葱 1/4 根（靠叶部分）",
      "name": "大葱",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.25,
+     "qtyMax": 0.25,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "鸡蛋 （可选，1 个）",
-     "name": "鸡蛋 （可选",
+     "name": "鸡蛋",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
@@ -43340,7 +43514,7 @@
     },
     {
      "raw": "温水 约 100ml（用于和面）",
-     "name": "温水 约",
+     "name": "温水",
      "qty": 100,
      "qtyMax": 100,
      "unit": "ml",
@@ -43661,7 +43835,7 @@
     },
     {
      "raw": "酥油或黄油 30g（涂抹用）",
-     "name": "酥油或黄油",
+     "name": "酥油",
      "qty": 30,
      "qtyMax": 30,
      "unit": "g",
@@ -44691,7 +44865,7 @@
    "amounts": [
     {
      "raw": "**酵头**",
-     "name": "**酵头**",
+     "name": "酵头",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -44703,16 +44877,16 @@
      "name": "面粉",
      "qty": 1,
      "qtyMax": 1,
-     "unit": null,
+     "unit": "cup",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "30 ℃ 温水（以不烫手为宜） 1 cup",
-     "name": "30 ℃ 温水 1 cup",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "温水",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "cup",
      "perServing": false,
      "optional": false
     },
@@ -44736,7 +44910,7 @@
     },
     {
      "raw": "**面团**",
-     "name": "**面团**",
+     "name": "面团",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -44746,9 +44920,9 @@
     {
      "raw": "面粉 2½ cup",
      "name": "面粉",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": null,
+     "qty": 20.5,
+     "qtyMax": 20.5,
+     "unit": "cup",
      "perServing": false,
      "optional": false
     },
@@ -44763,37 +44937,37 @@
     },
     {
      "raw": "糖或糖浆 ⅛ cup",
-     "name": "糖或糖浆 ⅛ cup",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "糖",
+     "qty": 0.125,
+     "qtyMax": 0.125,
+     "unit": "cup",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "奶制品 混合后共 ¼ cup （奶粉需要和水混合。）",
-     "name": "奶制品 混合后共 ¼ cup",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "奶制品混合后",
+     "qty": 0.25,
+     "qtyMax": 0.25,
+     "unit": "cup",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "黄油或玉米油 ⅛ cup",
-     "name": "黄油或玉米油 ⅛ cup",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "黄油",
+     "qty": 0.125,
+     "qtyMax": 0.125,
+     "unit": "cup",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "谷朊粉 ¼ ~ ½ cup （可选）",
-     "name": "谷朊粉 ¼ ~ ½ cup",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "谷朊粉",
+     "qty": 0.25,
+     "qtyMax": 0.5,
+     "unit": "cup",
      "perServing": false,
      "optional": true
     },
@@ -45112,10 +45286,10 @@
     },
     {
      "raw": "洋葱大半个 （大约 150 克，通常是肉的两倍重）",
-     "name": "洋葱大半个 （大约",
-     "qty": 150,
-     "qtyMax": 150,
-     "unit": "克",
+     "name": "洋葱大",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -45733,7 +45907,7 @@
    "amounts": [
     {
      "raw": "面粉 125g x 4= 500g，",
-     "name": "面粉 125g x 4",
+     "name": "面粉",
      "qty": 500,
      "qtyMax": 500,
      "unit": "g",
@@ -45742,7 +45916,7 @@
     },
     {
      "raw": "水 70 x 5 = 350g，",
-     "name": "水 70 x 5",
+     "name": "水",
      "qty": 350,
      "qtyMax": 350,
      "unit": "g",
@@ -45751,7 +45925,7 @@
     },
     {
      "raw": "橄榄油 7 x 5 =35g，",
-     "name": "橄榄油 7 x 5",
+     "name": "橄榄油",
      "qty": 35,
      "qtyMax": 35,
      "unit": "g",
@@ -45760,7 +45934,7 @@
     },
     {
      "raw": "酵母粉 1 x 5 = 5g，",
-     "name": "酵母粉 1 x 5",
+     "name": "酵母粉",
      "qty": 5,
      "qtyMax": 5,
      "unit": "g",
@@ -45769,7 +45943,7 @@
     },
     {
      "raw": "盐 0.6 x 5 = 3g，",
-     "name": "盐 0.6 x 5",
+     "name": "盐",
      "qty": 3,
      "qtyMax": 3,
      "unit": "g",
@@ -45778,7 +45952,7 @@
     },
     {
      "raw": "糖 0.6 x 5 = 3g",
-     "name": "糖 0.6 x 5",
+     "name": "糖",
      "qty": 3,
      "qtyMax": 3,
      "unit": "g",
@@ -46230,9 +46404,9 @@
     {
      "raw": "面类材料：单人一个方便面大小的量，可以在 70-230g 之间选择。",
      "name": "面类材料",
-     "qty": 70,
-     "qtyMax": 230,
-     "unit": "g",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -46256,7 +46430,8 @@
     },
     {
      "raw": "其中青菜体积可忽略",
-     "name": "其中青菜体积可忽略",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -46648,7 +46823,7 @@
    "amounts": [
     {
      "raw": "白面煎饼数量 = 份数 * 2 张",
-     "name": "白面煎饼数量",
+     "name": "白面煎饼",
      "qty": 2,
      "qtyMax": 2,
      "unit": "张",
@@ -47341,7 +47516,7 @@
      "qty": 50,
      "qtyMax": 50,
      "unit": "克",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
@@ -47350,7 +47525,7 @@
      "qty": 5,
      "qtyMax": 5,
      "unit": "片",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
@@ -47434,38 +47609,38 @@
    "amounts": [
     {
      "raw": "方便面用量为 1 包/人。",
-     "name": "方便面用量为",
+     "name": "方便面",
      "qty": 1,
      "qtyMax": 1,
      "unit": "包",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "鸡蛋的用量为 1 个/人。",
-     "name": "鸡蛋的用量为",
+     "name": "鸡蛋",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "火腿肠的用量为 1 个/人。",
-     "name": "火腿肠的用量为",
+     "name": "火腿肠",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "食用油的用量为 10 - 18 ml / 人。",
-     "name": "食用油的用量为",
+     "name": "食用油",
      "qty": 10,
      "qtyMax": 18,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     }
    ],
@@ -47608,11 +47783,11 @@
    "amounts": [
     {
      "raw": "河粉用量为 250 g/人，如果需要更大食量，可再加 100g/人 向下取整。",
-     "name": "河粉用量为",
+     "name": "河粉",
      "qty": 250,
      "qtyMax": 250,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
@@ -47621,16 +47796,52 @@
      "qty": 30,
      "qtyMax": 30,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
+     "optional": false
+    },
+    {
+     "raw": "黄瓜丝 30g/人、面筋块 30g/人、绿豆芽 30g/人、打碎的鸡蛋 1 个/人。",
+     "name": "面筋块",
+     "qty": 30,
+     "qtyMax": 30,
+     "unit": "g",
+     "perServing": true,
+     "optional": false
+    },
+    {
+     "raw": "黄瓜丝 30g/人、面筋块 30g/人、绿豆芽 30g/人、打碎的鸡蛋 1 个/人。",
+     "name": "绿豆芽",
+     "qty": 30,
+     "qtyMax": 30,
+     "unit": "g",
+     "perServing": true,
+     "optional": false
+    },
+    {
+     "raw": "黄瓜丝 30g/人、面筋块 30g/人、绿豆芽 30g/人、打碎的鸡蛋 1 个/人。",
+     "name": "打碎的鸡蛋",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "拍碎的蒜瓣 2 个/人、小葱 1 根/人",
-     "name": "拍碎的蒜瓣",
+     "name": "蒜瓣",
      "qty": 2,
      "qtyMax": 2,
      "unit": "个",
-     "perServing": false,
+     "perServing": true,
+     "optional": false
+    },
+    {
+     "raw": "拍碎的蒜瓣 2 个/人、小葱 1 根/人",
+     "name": "小葱",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "根",
+     "perServing": true,
      "optional": false
     },
     {
@@ -47639,7 +47850,7 @@
      "qty": 20,
      "qtyMax": 20,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
@@ -47653,7 +47864,7 @@
     },
     {
      "raw": "老抽/生抽，分别为每 250g 河粉 10ml/15ml。",
-     "name": "老抽/生抽",
+     "name": "老抽",
      "qty": 250,
      "qtyMax": 250,
      "unit": "g",
@@ -47853,7 +48064,7 @@
     },
     {
      "raw": "鸡蛋 （可选,2 个）",
-     "name": "鸡蛋 （可选",
+     "name": "鸡蛋",
      "qty": 2,
      "qtyMax": 2,
      "unit": "个",
@@ -47951,7 +48162,7 @@
    "amounts": [
     {
      "raw": "肉丁/肉末 150g",
-     "name": "肉丁/肉末",
+     "name": "肉丁",
      "qty": 150,
      "qtyMax": 150,
      "unit": "g",
@@ -47960,10 +48171,11 @@
     },
     {
      "raw": "如果 *面条* 选择了*挂面*：150g",
-     "name": "如果 *面条* 选择了*挂面*",
-     "qty": 150,
-     "qtyMax": 150,
-     "unit": "g",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
@@ -47978,7 +48190,7 @@
     },
     {
      "raw": "菜码 总量 35g",
-     "name": "菜码 总量",
+     "name": "菜码",
      "qty": 35,
      "qtyMax": 35,
      "unit": "g",
@@ -48717,9 +48929,9 @@
     {
      "raw": "单人，能支撑一个成年人不饥饿状态约 3 至 4 小时。",
      "name": "单人",
-     "qty": 3,
-     "qtyMax": 3,
-     "unit": null,
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -48970,7 +49182,7 @@
      "qty": 50,
      "qtyMax": 50,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
@@ -48979,7 +49191,7 @@
      "qty": 300,
      "qtyMax": 300,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
@@ -48993,11 +49205,11 @@
     },
     {
      "raw": "牛油一汤匙 / 人",
-     "name": "牛油一汤匙 / 人",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
-     "perServing": false,
+     "name": "牛油",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "汤匙",
+     "perServing": true,
      "optional": false
     }
    ],
@@ -49197,7 +49409,7 @@
      "qty": 100,
      "qtyMax": 100,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
@@ -49283,10 +49495,11 @@
    "amounts": [
     {
      "raw": "一般一个人可以食用 100ml-200ml 的米。",
-     "name": "一般一个人可以食用",
-     "qty": 100,
-     "qtyMax": 100,
-     "unit": "ml",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
@@ -49295,16 +49508,16 @@
      "name": "江南米",
      "qty": 1,
      "qtyMax": 1,
-     "unit": null,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "北方大米，米和水放在电饭煲的容器内，食指触及米，水量能刚好没过食指的第一个指节（即大约 2 厘米处）。",
      "name": "北方大米",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": null,
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     }
@@ -49950,7 +50163,7 @@
     },
     {
      "raw": "面量 120 克 * 份数",
-     "name": "面量",
+     "name": "面",
      "qty": 120,
      "qtyMax": 120,
      "unit": "克",
@@ -50120,7 +50333,7 @@
     },
     {
      "raw": "红葱油可选 10g",
-     "name": "红葱油可选",
+     "name": "红葱油",
      "qty": 10,
      "qtyMax": 10,
      "unit": "g",
@@ -50275,10 +50488,11 @@
     },
     {
      "raw": "煮熟的腊肉 100g",
-     "name": "煮熟的腊肉",
-     "qty": 100,
-     "qtyMax": 100,
-     "unit": "g",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
@@ -50828,7 +51042,7 @@
     },
     {
      "raw": "火腿肠或鸡胸肉 50g",
-     "name": "火腿肠或鸡胸肉",
+     "name": "火腿肠",
      "qty": 50,
      "qtyMax": 50,
      "unit": "g",
@@ -50837,7 +51051,7 @@
     },
     {
      "raw": "玉米粒和青豆总共 30g",
-     "name": "玉米粒和青豆总共",
+     "name": "玉米粒和青豆",
      "qty": 30,
      "qtyMax": 30,
      "unit": "g",
@@ -50986,61 +51200,61 @@
    "amounts": [
     {
      "raw": "冷饭（份数*500ml）",
-     "name": "冷饭（份数*",
+     "name": "冷饭",
      "qty": 500,
      "qtyMax": 500,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "鸡蛋 （份数*1.5 // 1 向下取整）",
-     "name": "鸡蛋 （份数*",
+     "name": "鸡蛋",
      "qty": 1.5,
      "qtyMax": 1.5,
      "unit": null,
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "火腿（份数*2 个）",
-     "name": "火腿（份数*",
+     "name": "火腿",
      "qty": 2,
      "qtyMax": 2,
      "unit": "个",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "黄瓜（可选，份数*30g）",
-     "name": "黄瓜（可选",
+     "name": "黄瓜",
      "qty": 30,
      "qtyMax": 30,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": true
     },
     {
      "raw": "胡萝卜（可选，份数*30g）",
-     "name": "胡萝卜（可选",
+     "name": "胡萝卜",
      "qty": 30,
      "qtyMax": 30,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": true
     },
     {
      "raw": "油（份数*12ml）",
-     "name": "油（份数*",
+     "name": "油",
      "qty": 12,
      "qtyMax": 12,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "盐（份数\\*4g - 份数*6g）",
-     "name": "盐（份数\\*",
+     "name": "盐",
      "qty": 4,
      "qtyMax": 4,
      "unit": "g",
@@ -51049,29 +51263,29 @@
     },
     {
      "raw": "胡椒粉（份数*8g）",
-     "name": "胡椒粉（份数*",
+     "name": "胡椒粉",
      "qty": 8,
      "qtyMax": 8,
      "unit": "g",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "香葱（份数*1 颗）",
-     "name": "香葱（份数*",
+     "name": "香葱",
      "qty": 1,
      "qtyMax": 1,
      "unit": "颗",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "生抽（份数*10ml）",
-     "name": "生抽（份数*",
+     "name": "生抽",
      "qty": 10,
      "qtyMax": 10,
      "unit": "ml",
-     "perServing": false,
+     "perServing": true,
      "optional": false
     }
    ],
@@ -51188,7 +51402,8 @@
    "amounts": [
     {
      "raw": "根据个人经验，一包袋装螺蛳粉足够一人一餐食（虽然看着很大包）",
-     "name": "根据个人经验",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -51362,7 +51577,7 @@
     },
     {
      "raw": "食用油的用量为 20g",
-     "name": "食用油的用量为",
+     "name": "食用油",
      "qty": 20,
      "qtyMax": 20,
      "unit": "g",
@@ -51565,7 +51780,7 @@
     },
     {
      "raw": "盐的用量为：2g。",
-     "name": "盐的用量为",
+     "name": "盐",
      "qty": 2,
      "qtyMax": 2,
      "unit": "g",
@@ -51574,7 +51789,7 @@
     },
     {
      "raw": "食用油的用量为 10 - 18 ml。",
-     "name": "食用油的用量为",
+     "name": "食用油",
      "qty": 10,
      "qtyMax": 18,
      "unit": "ml",
@@ -51583,7 +51798,7 @@
     },
     {
      "raw": "鸡精的用量为：2g。",
-     "name": "鸡精的用量为",
+     "name": "鸡精",
      "qty": 2,
      "qtyMax": 2,
      "unit": "g",
@@ -51592,7 +51807,7 @@
     },
     {
      "raw": "生抽的用量为：10ml。",
-     "name": "生抽的用量为",
+     "name": "生抽",
      "qty": 10,
      "qtyMax": 10,
      "unit": "ml",
@@ -51601,7 +51816,7 @@
     },
     {
      "raw": "耗油的用量为：5g。",
-     "name": "耗油的用量为",
+     "name": "耗油",
      "qty": 5,
      "qtyMax": 5,
      "unit": "g",
@@ -51610,7 +51825,7 @@
     },
     {
      "raw": "十三香的用量为：1g。",
-     "name": "十三香的用量为",
+     "name": "十三香",
      "qty": 1,
      "qtyMax": 1,
      "unit": "g",
@@ -51619,7 +51834,7 @@
     },
     {
      "raw": "老抽的用量为：5ml。",
-     "name": "老抽的用量为",
+     "name": "老抽",
      "qty": 5,
      "qtyMax": 5,
      "unit": "ml",
@@ -51628,7 +51843,7 @@
     },
     {
      "raw": "味精的用量为：1g。",
-     "name": "味精的用量为",
+     "name": "味精",
      "qty": 1,
      "qtyMax": 1,
      "unit": "g",
@@ -51637,7 +51852,7 @@
     },
     {
      "raw": "热水的用量为：150ml。",
-     "name": "热水的用量为",
+     "name": "热水",
      "qty": 150,
      "qtyMax": 150,
      "unit": "ml",
@@ -51929,19 +52144,21 @@
     },
     {
      "raw": "如果觉得酱料较为清淡，可以加入 2 至 5 克盐",
-     "name": "如果觉得酱料较为清淡",
-     "qty": 2,
-     "qtyMax": 2,
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
      "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "如果想要酱料鲜一些，可以加入 2 克糖",
-     "name": "如果想要酱料鲜一些",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": "克",
+     "name": null,
+     "note": true,
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     }
@@ -52414,9 +52631,9 @@
     {
      "raw": "胡萝卜 1/4 根",
      "name": "胡萝卜",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.25,
+     "qtyMax": 0.25,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
@@ -52579,7 +52796,7 @@
      "name": "鸡蛋",
      "qty": 3,
      "qtyMax": 3,
-     "unit": null,
+     "unit": "枚",
      "perServing": false,
      "optional": false
     },
@@ -53261,7 +53478,7 @@
     },
     {
      "raw": "温水 约 60ml",
-     "name": "温水 约",
+     "name": "温水",
      "qty": 60,
      "qtyMax": 60,
      "unit": "ml",
@@ -53926,10 +54143,10 @@
     },
     {
      "raw": "陈醋 45ml（约 3 汤匙，醋与麻酱比例约 3:2）",
-     "name": "陈醋 45ml（约 3 汤匙",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": null,
+     "name": "陈醋",
+     "qty": 45,
+     "qtyMax": 45,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
@@ -54131,7 +54348,7 @@
     },
     {
      "raw": "芥末: （约 2cm）",
-     "name": "芥末",
+     "name": "芥末:",
      "qty": 2,
      "qtyMax": 2,
      "unit": null,
@@ -54231,74 +54448,74 @@
    "amounts": [
     {
      "raw": "1 颗 油麦菜（约 200g） * 份数",
-     "name": "1 颗 油麦菜 * 份数",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
-     "perServing": false,
+     "name": "油麦菜",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "颗",
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "15ml 醋 * 份数",
-     "name": "15ml 醋 * 份数",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
-     "perServing": false,
+     "name": "醋",
+     "qty": 15,
+     "qtyMax": 15,
+     "unit": "ml",
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "5ml 酱油 * 份数",
-     "name": "5ml 酱油 * 份数",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
-     "perServing": false,
+     "name": "酱油",
+     "qty": 5,
+     "qtyMax": 5,
+     "unit": "ml",
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "10ml 芝麻酱 * 份数",
-     "name": "10ml 芝麻酱 * 份数",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
-     "perServing": false,
+     "name": "芝麻酱",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "ml",
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "5ml 香油 * 份数",
-     "name": "5ml 香油 * 份数",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
-     "perServing": false,
+     "name": "香油",
+     "qty": 5,
+     "qtyMax": 5,
+     "unit": "ml",
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "5g 糖 * 份数",
-     "name": "5g 糖 * 份数",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
-     "perServing": false,
+     "name": "糖",
+     "qty": 5,
+     "qtyMax": 5,
+     "unit": "g",
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "10ml 蚝油 * 份数",
-     "name": "10ml 蚝油 * 份数",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
-     "perServing": false,
+     "name": "蚝油",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "ml",
+     "perServing": true,
      "optional": false
     },
     {
      "raw": "两**头**蒜 * 份数",
-     "name": "两**头**蒜 * 份数",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
-     "perServing": false,
+     "name": "蒜",
+     "qty": 2,
+     "qtyMax": 2,
+     "unit": "头",
+     "perServing": true,
      "optional": false
     }
    ],
@@ -55006,10 +55223,10 @@
    "amounts": [
     {
      "raw": "包菜 半 颗",
-     "name": "包菜 半 颗",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "包菜",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "颗",
      "perServing": false,
      "optional": false
     },
@@ -55033,10 +55250,10 @@
     },
     {
      "raw": "胡萝卜 半 根",
-     "name": "胡萝卜 半 根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "胡萝卜",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
@@ -55059,11 +55276,56 @@
      "optional": false
     },
     {
+     "raw": "盐 2 g、生抽 15 ml、老抽 10 ml、蚝油 10 ml",
+     "name": "生抽",
+     "qty": 15,
+     "qtyMax": 15,
+     "unit": "ml",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "盐 2 g、生抽 15 ml、老抽 10 ml、蚝油 10 ml",
+     "name": "老抽",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "ml",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "盐 2 g、生抽 15 ml、老抽 10 ml、蚝油 10 ml",
+     "name": "蚝油",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "ml",
+     "perServing": false,
+     "optional": false
+    },
+    {
      "raw": "葱 半 根、蒜瓣 2 片、干辣椒 5 根",
-     "name": "葱 半 根、蒜瓣",
+     "name": "葱",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "根",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "葱 半 根、蒜瓣 2 片、干辣椒 5 根",
+     "name": "蒜瓣",
      "qty": 2,
      "qtyMax": 2,
      "unit": "片",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "葱 半 根、蒜瓣 2 片、干辣椒 5 根",
+     "name": "干辣椒",
+     "qty": 5,
+     "qtyMax": 5,
+     "unit": "根",
      "perServing": false,
      "optional": false
     }
@@ -57035,7 +57297,7 @@
     },
     {
      "raw": "淀粉（在锅里完全能盖住玉米粒表面为准，在 40 - 70g）",
-     "name": "淀粉（在锅里完全能盖住玉米粒表面为准",
+     "name": "淀粉",
      "qty": 40,
      "qtyMax": 70,
      "unit": "g",
@@ -57594,10 +57856,10 @@
     },
     {
      "raw": "葱 半 根",
-     "name": "葱 半 根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "葱",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "根",
      "perServing": false,
      "optional": false
     },
@@ -57667,7 +57929,7 @@
    "amounts": [
     {
      "raw": "花菜 约 300 g （约 1/2 中等大小的花菜）",
-     "name": "花菜 约",
+     "name": "花菜",
      "qty": 300,
      "qtyMax": 300,
      "unit": "g",
@@ -57940,36 +58202,36 @@
     {
      "raw": "食盐 1/2 茶匙",
      "name": "食盐",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "茶匙",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "李大厨牌子的炒菜料 1/2 茶匙",
      "name": "李大厨牌子的炒菜料",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "茶匙",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "李大厨牌子的肉香味 1/2 茶匙",
      "name": "李大厨牌子的肉香味",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "茶匙",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "味精 1/4 茶匙",
      "name": "味精",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": null,
+     "qty": 0.25,
+     "qtyMax": 0.25,
+     "unit": "茶匙",
      "perServing": false,
      "optional": false
     },
@@ -58151,7 +58413,7 @@
    "amounts": [
     {
      "raw": "茄子数量 = 份数 *  1.8 个",
-     "name": "茄子数量",
+     "name": "茄子",
      "qty": 1.8,
      "qtyMax": 1.8,
      "unit": "个",
@@ -58170,9 +58432,9 @@
     {
      "raw": "虾皮 = 份数 * 正常男子手抓半把",
      "name": "虾皮",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "把",
      "perServing": true,
      "optional": false
     },
@@ -58881,10 +59143,10 @@
     },
     {
      "raw": "调一个灵魂料汁儿",
-     "name": "调一个灵魂料汁儿",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "调",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -58917,10 +59179,19 @@
     },
     {
      "raw": "大蒜四五瓣、小米辣一两根",
-     "name": "大蒜四五瓣、小米辣一两根",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "大蒜",
+     "qty": 4,
+     "qtyMax": 5,
+     "unit": "瓣",
+     "perServing": false,
+     "optional": false
+    },
+    {
+     "raw": "大蒜四五瓣、小米辣一两根",
+     "name": "小米辣",
+     "qty": 1,
+     "qtyMax": 2,
+     "unit": "根",
      "perServing": false,
      "optional": false
     }
@@ -59629,7 +59900,7 @@
    "amounts": [
     {
      "raw": "青茄子的数量 = 份数 * 0.7 个",
-     "name": "青茄子的数量",
+     "name": "青茄子",
      "qty": 0.7,
      "qtyMax": 0.7,
      "unit": "个",
@@ -59693,9 +59964,9 @@
     {
      "raw": "面粉 = 青茄子数量 * 150 克",
      "name": "面粉",
-     "qty": 150,
-     "qtyMax": 150,
-     "unit": "克",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
@@ -59711,9 +59982,9 @@
     {
      "raw": "酱油 = 茄子数量 * 7 克（向上取整）",
      "name": "酱油",
-     "qty": 7,
-     "qtyMax": 7,
-     "unit": "克",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     }
@@ -59825,9 +60096,9 @@
     {
      "raw": "老豆腐 1 块 （市场买 1.25 格 * 人）",
      "name": "老豆腐",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "块",
      "perServing": false,
      "optional": false
     },
@@ -60001,7 +60272,7 @@
     },
     {
      "raw": "蚝油 大约 7ml",
-     "name": "蚝油 大约",
+     "name": "蚝油",
      "qty": 7,
      "qtyMax": 7,
      "unit": "ml",
@@ -60019,7 +60290,7 @@
     },
     {
      "raw": "食用盐 大约 2g",
-     "name": "食用盐 大约",
+     "name": "食用盐",
      "qty": 2,
      "qtyMax": 2,
      "unit": "g",
@@ -60124,7 +60395,7 @@
    "amounts": [
     {
      "raw": "茄子的数量 = 份数 * 1 个 （每个茄子约 150g）",
-     "name": "茄子的数量",
+     "name": "茄子",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
@@ -60133,7 +60404,7 @@
     },
     {
      "raw": "土豆数量 = 份数 * 1 个（每个土豆约 150g）",
-     "name": "土豆数量",
+     "name": "土豆",
      "qty": 1,
      "qtyMax": 1,
      "unit": "个",
@@ -60142,7 +60413,7 @@
     },
     {
      "raw": "肉量 = 份数 * 180 克",
-     "name": "肉量",
+     "name": "肉",
      "qty": 180,
      "qtyMax": 180,
      "unit": "克",
@@ -60151,7 +60422,7 @@
     },
     {
      "raw": "酱油量 = 份数 * 15 毫升",
-     "name": "酱油量",
+     "name": "酱油",
      "qty": 15,
      "qtyMax": 15,
      "unit": "毫升",
@@ -60160,7 +60431,7 @@
     },
     {
      "raw": "盐量 = 份数 * 5 克",
-     "name": "盐量",
+     "name": "盐",
      "qty": 5,
      "qtyMax": 5,
      "unit": "克",
@@ -60169,7 +60440,7 @@
     },
     {
      "raw": "辣椒量 = 50 克（调味，所以无论多少人都放这些。）",
-     "name": "辣椒量",
+     "name": "辣椒",
      "qty": 50,
      "qtyMax": 50,
      "unit": "克",
@@ -60178,10 +60449,10 @@
     },
     {
      "raw": "蒜量 = 3 瓣（调味，所以无论多少人都放这些。注意是里面的小瓣 3 瓣，而**不是3整头**）",
-     "name": "蒜量",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "蒜",
+     "qty": 3,
+     "qtyMax": 3,
+     "unit": "瓣",
      "perServing": false,
      "optional": false
     }
@@ -60514,7 +60785,7 @@
    "amounts": [
     {
      "raw": "白豆腐的数量 = 份数 * 0.8 向上取整。",
-     "name": "白豆腐的数量",
+     "name": "白豆腐",
      "qty": 0.8,
      "qtyMax": 0.8,
      "unit": null,
@@ -60523,7 +60794,7 @@
     },
     {
      "raw": "辣椒的数量 = 1.5 只/三人。",
-     "name": "辣椒的数量",
+     "name": "辣椒",
      "qty": 1.5,
      "qtyMax": 1.5,
      "unit": "只",
@@ -60532,7 +60803,7 @@
     },
     {
      "raw": "葱的数量 = 2 根/三人。",
-     "name": "葱的数量",
+     "name": "葱",
      "qty": 2,
      "qtyMax": 2,
      "unit": "根",
@@ -60541,7 +60812,7 @@
     },
     {
      "raw": "盐量 = 份数 * 3g。",
-     "name": "盐量",
+     "name": "盐",
      "qty": 3,
      "qtyMax": 3,
      "unit": "g",
@@ -60550,7 +60821,7 @@
     },
     {
      "raw": "鸡精量 = 份数 * 1.5g。",
-     "name": "鸡精量",
+     "name": "鸡精",
      "qty": 1.5,
      "qtyMax": 1.5,
      "unit": "g",
@@ -60766,10 +61037,10 @@
     },
     {
      "raw": "大蒜半个，切碎为蒜末",
-     "name": "大蒜半个",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "大蒜",
+     "qty": 0.5,
+     "qtyMax": 0.5,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
@@ -60885,7 +61156,7 @@
    "amounts": [
     {
      "raw": "西兰花 约 200 g （约 1/2 中等大小的西兰花）",
-     "name": "西兰花 约",
+     "name": "西兰花",
      "qty": 200,
      "qtyMax": 200,
      "unit": "g",
@@ -61020,7 +61291,8 @@
    "amounts": [
     {
      "raw": "根据锅的类型决策不同量的油",
-     "name": "根据锅的类型决策不同量的油",
+     "name": null,
+     "note": true,
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -61047,73 +61319,73 @@
     },
     {
      "raw": "1 个长的上小下大的茄子（注意不要使用浙茄和圆茄）",
-     "name": "1 个长的上小下大的茄子",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "长的上小下大的茄子",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "个",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "1 份蒲烧汁",
-     "name": "1 份蒲烧汁",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "蒲烧汁",
+     "qty": 1,
+     "qtyMax": 1,
+     "unit": "份",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "20 ml 蜂蜜",
-     "name": "20 ml 蜂蜜",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "蜂蜜",
+     "qty": 20,
+     "qtyMax": 20,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "15 ml 白糖",
-     "name": "15 ml 白糖",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "白糖",
+     "qty": 15,
+     "qtyMax": 15,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "40 ml 生抽",
-     "name": "40 ml 生抽",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "生抽",
+     "qty": 40,
+     "qtyMax": 40,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "10 ml 老抽",
-     "name": "10 ml 老抽",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "老抽",
+     "qty": 10,
+     "qtyMax": 10,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "20 ml 料酒",
-     "name": "20 ml 料酒",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "料酒",
+     "qty": 20,
+     "qtyMax": 20,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     },
     {
      "raw": "100 ml 水",
-     "name": "100 ml 水",
-     "qty": null,
-     "qtyMax": null,
-     "unit": null,
+     "name": "水",
+     "qty": 100,
+     "qtyMax": 100,
+     "unit": "ml",
      "perServing": false,
      "optional": false
     }
@@ -62829,72 +63101,72 @@
     {
      "raw": "豆角 300g * 2 人",
      "name": "豆角",
-     "qty": 300,
-     "qtyMax": 300,
-     "unit": "g",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "土豆 1 个 * 2 人",
      "name": "土豆",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": "个",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "西红柿 1 个 * 2 人",
      "name": "西红柿",
-     "qty": 1,
-     "qtyMax": 1,
-     "unit": "个",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "螺丝椒（可选）2 个 * 2 人",
      "name": "螺丝椒",
-     "qty": 2,
-     "qtyMax": 2,
-     "unit": "个",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": true
     },
     {
      "raw": "盐 6g * 2 人",
      "name": "盐",
-     "qty": 6,
-     "qtyMax": 6,
-     "unit": "g",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "生抽 6ml * 2 人",
      "name": "生抽",
-     "qty": 6,
-     "qtyMax": 6,
-     "unit": "ml",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "五香粉 3g * 2 人",
      "name": "五香粉",
-     "qty": 3,
-     "qtyMax": 3,
-     "unit": "g",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
     {
      "raw": "蚝油 6ml * 2 人",
      "name": "蚝油",
-     "qty": 6,
-     "qtyMax": 6,
-     "unit": "ml",
+     "qty": null,
+     "qtyMax": null,
+     "unit": null,
      "perServing": false,
      "optional": false
     },
@@ -62927,7 +63199,7 @@
     },
     {
      "raw": "香菜碎（可选）根据口味加",
-     "name": "香菜碎根据口味加",
+     "name": "香菜碎",
      "qty": null,
      "qtyMax": null,
      "unit": null,
@@ -63060,7 +63332,7 @@
     },
     {
      "raw": "葱 （大约 10cm 即可，葱绿最佳）",
-     "name": "葱 （大约",
+     "name": "葱",
      "qty": 10,
      "qtyMax": 10,
      "unit": null,
@@ -63692,7 +63964,7 @@
     },
     {
      "raw": "生抽 / 味极鲜 6ml（可选调味）",
-     "name": "生抽 / 味极鲜",
+     "name": "生抽",
      "qty": 6,
      "qtyMax": 6,
      "unit": "ml",
@@ -63831,7 +64103,7 @@
     },
     {
      "raw": "生抽 / 味极鲜 8ml",
-     "name": "生抽 / 味极鲜",
+     "name": "生抽",
      "qty": 8,
      "qtyMax": 8,
      "unit": "ml",

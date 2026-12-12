@@ -224,7 +224,7 @@
   }
 
   // ---------- 采购清单 ----------
-  const UNIT = { g: ['g', 1], 克: ['g', 1], kg: ['g', 1000], 千克: ['g', 1000], 公斤: ['g', 1000], 斤: ['g', 500], 两: ['g', 50], ml: ['ml', 1], 毫升: ['ml', 1], l: ['ml', 1000], 升: ['ml', 1000] };
+  const UNIT = { g: ['g', 1], 克: ['g', 1], kg: ['g', 1000], 千克: ['g', 1000], 公斤: ['g', 1000], 斤: ['g', 500], 两: ['g', 50], ml: ['ml', 1], 毫升: ['ml', 1], l: ['ml', 1000], 升: ['ml', 1000], 颗: ['个', 1], 只: ['个', 1], 枚: ['个', 1] };
   const normName = (n) => { const x = (n || '').trim(); return R.synonyms[x] || x; };
   const isStaple = (n) => R.staples.includes(n);
   const category = (n) => isStaple(n) ? '常备调料' : (R.categories.find(([, kws]) => kws.some((k) => n.includes(k))) || ['蔬菜水果'])[0];
@@ -252,35 +252,39 @@
             const u = a.unit ? (UNIT[a.unit.toLowerCase()] || [a.unit, 1]) : ['份', 1];
             unit = u[0]; q = (a.qtyMax ?? a.qty) * u[1] * scaleFactor(d, a, peopleOf(s, meal));
           }
-          const key = `${name}|${unit || '?'}`;
-          if (seen.has(key)) continue; seen.add(key);
+          // 同一种食材只占一行；不同菜谱单位不同（个 / g / 份）时在这一行里分开累加
+          const key = name;
+          const once = `${name}|${unit || '?'}`;
+          if (seen.has(once)) continue; seen.add(once);
           let it = map.get(key);
-          if (!it) { it = { key, name, unit, qty: 0, unknown: false, optional: true, uses: [], firstDate: s, cat: category(name) }; map.set(key, it); }
-          if (q == null) it.unknown = true; else it.qty += q;
+          if (!it) { it = { key, name, parts: {}, unknown: false, optional: true, uses: [], firstDate: s, cat: category(name) }; map.set(key, it); }
+          if (q == null) it.unknown = true; else it.parts[unit] = (it.parts[unit] || 0) + q;
           if (!a.optional) it.optional = false;
           if (s < it.firstDate) it.firstDate = s;
           it.uses.push({ date: s, meal, people: peopleOf(s, meal), dish: d.name, raw: a.raw || a.name });
         }
       }
     }
-    // 只有“没有数量”的那一行和有数量的同名行并存时，合并显示
-    const items = [...map.values()];
-    for (const it of items) if (it.unit == null && items.some((o) => o !== it && o.name === it.name && o.unit)) it.mergeInto = items.find((o) => o.name === it.name && o.unit).key;
-    for (const it of items) if (it.mergeInto) { const t = map.get(it.mergeInto); t.uses.push(...it.uses); t.extraUnknown = true; }
-    const list = items.filter((it) => !it.mergeInto);
+    const list = [...map.values()];
     for (const it of list) {
       const wk = weekday(it.firstDate);
       it.batch = it.cat !== '常备调料' && perishable(it.name) && (wk === 0 || wk >= 4) ? 'mid' : 'main';
     }
     return list.sort((a, b) => a.cat.localeCompare(b.cat, 'zh') || a.name.localeCompare(b.name, 'zh'));
   }
-  function showQty(it) {
-    if (it.unit == null) return '适量（见菜谱）';
-    let q = it.qty; let u = it.unit;
+  function showPart(q, u) {
     if (u === 'g') { if (q >= 1000) { q = Math.round(q / 100) / 10; u = 'kg'; } else q = q >= 100 ? Math.round(q / 10) * 10 : Math.ceil(q); }
     else if (u === 'ml') { if (q >= 1000) { q = Math.round(q / 100) / 10; u = 'L'; } else q = Math.ceil(q); }
     else q = Math.ceil(q - 1e-9);
-    return `约 ${q}${u === '份' ? ' 份' : u}${it.extraUnknown ? ' + 适量' : ''}`;
+    return `${q}${u === '份' ? ' 份' : u}`;
+  }
+  function showQty(it) {
+    const parts = Object.entries(it.parts || {}).filter(([, q]) => q > 0);
+    if (!parts.length) return '适量（见菜谱）';
+    // 常用单位放前面：重量/容量/个数，“份”（原文没写单位）放最后
+    const rank = (u) => (u === '份' ? 9 : u === 'g' || u === 'ml' ? 0 : 1);
+    parts.sort((a, b) => rank(a[0]) - rank(b[0]));
+    return `约 ${parts.map(([u, q]) => showPart(q, u)).join(' + ')}${it.unknown ? ' + 适量' : ''}`;
   }
   function diffLists(a, b) {
     const A = new Map(a.map((x) => [x.key, x])); const B = new Map(b.map((x) => [x.key, x]));
